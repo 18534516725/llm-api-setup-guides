@@ -1,6 +1,6 @@
 ---
 title: 中文 AI API 接入教程
-description: 139 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Claude Code 与主流工具配置和排错教程。
+description: 149 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Claude Code 与主流工具配置和排错教程。
 ---
 
 # 中文 AI API 接入教程
@@ -11,7 +11,7 @@ description: 139 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Clau
 
 ## 一把 Key，接入你真正使用的 AI 工具
 
-这里整理了 **139 篇中文实操文档**，覆盖 AI 编程工具、Agent 协议、本地模型、聊天客户端、开发框架、知识库、自动化平台、可观测性与自动化评测。每篇教程都从安装讲到首次请求，并把密钥安全、MCP 权限、401、404、429、协议不匹配和流式输出等高频问题讲清楚。
+这里整理了 **149 篇中文实操文档**，覆盖 AI 编程工具、Agent 协议、本地模型、聊天客户端、开发框架、知识库、自动化平台、可观测性与自动化评测。每篇教程都从安装讲到首次请求，并把密钥安全、MCP 权限、401、404、429、协议不匹配和流式输出等高频问题讲清楚。
 
 <div class="hero__actions">
   <a class="md-button md-button--primary" href="教程总目录/">浏览全部教程</a>
@@ -22,9 +22,26 @@ description: 139 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Clau
 
 <div class="trust-row" markdown>
 
-**139 篇中文文档** · **99 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
+**149 篇中文文档** · **108 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
 
 </div>
+
+## 2026 年 11 月更新：10 篇 Agent 与前沿技术教程
+
+分别标明成熟度、官方来源与验证范围，不将研究原型、Beta 或草案当作普遍可用的稳定能力。
+
+| 教程 | 内容 |
+|---|---|
+| [DeepSeek SuperAgent 中文教程：安装、GitHub 接单与安全验收](coding-tools/deepseek-superagent.md) | 从 DSH Bundle 安装到 GitHub Issue 接单，说明 dsh-superagent 的账号隔离、授权名单、工作目录、状态检查和研究原型边界。 |
+| [OpenViking 中文教程：上下文数据库、长期记忆与 CLI 入门](developer-integration/openviking.md) | 通过官方安装向导和 ov CLI 完成资源导入、异步任务检查、目录浏览与检索，理解 L0/L1/L2 以及用户隔离边界。 |
+| [PageIndex 中文教程：无向量 RAG、本地 PDF 索引与证据验证](self-hosted/pageindex.md) | 使用 PageIndexClient 完成本地 PDF 索引和问答，区分树检索、向量 RAG、云端视觉解析及引用验证，提供成本与排错清单。 |
+| [Hermes Agent 中文教程：安装、自定义模型、长期记忆与安全配置](self-hosted/hermes-agent.md) | 从 Hermes CLI 安装到模型和工具配置，完成只读任务、跨会话记忆验证，并说明 Skills、消息网关、定时任务和权限风险。 |
+| [DeerFlow 中文教程：Docker 部署、模型配置、沙箱与多 Agent 验收](self-hosted/deerflow.md) | 使用当前 DeerFlow 安装向导完成 Docker 启动，逐层验证模型、文件、沙箱和子任务，说明开发模式、工具审批与公网部署风险。 |
+| [AG-UI 1.0 中文教程：Agent 事件流、工具进度与前端接入](developer-integration/ag-ui.md) | 理解 AG-UI 与 MCP、A2A 的分工，用无模型费用的事件示例检查文本流、工具调用、状态和结束语义，再接入真实后端。 |
+| [WebMCP 中文教程：给网页注册 AI 工具与渐进增强](developer-integration/webmcp.md) | 用一个完整只读 HTML 示例理解 document.modelContext.registerTool，区分 WebMCP、后端 MCP、浏览器自动化与搜索收录，并提供安全检查。 |
+| [MCP 2026 年 11 月更新：Events、Skills 与文件传输怎么跟进](basics/mcp-extensions-2026-11.md) | 区分 MCP 核心规范、Beta 扩展和草案，说明 Events、Skills over MCP 与文件传输的落地条件、兼容性检查和安全验收。 |
+| [GEPA 中文教程：用评测反馈优化 Prompt 与 Agent](developer-integration/gepa.md) | 用隔离环境和小数据集学习 GEPA 的反思优化，区分任务模型、反思模型、评测预算和测试集，并说明默认评分器的局限。 |
+| [Agent Lightning v1 中文教程：Agent 强化学习、Calc-X 与 Score Centering](developer-integration/agent-lightning.md) | 理解 Agent Lightning v1 的 Trainer、Gateway 和 Controller，按官方 Calc-X 路线准备 GPU 环境，并区分稳定文档与最新训练示例。 |
 
 ## 2026 年 10 月更新：18 篇工具与实战教程
 

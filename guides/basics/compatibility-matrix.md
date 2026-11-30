@@ -1,6 +1,6 @@
 # 主流 AI 工具自定义 API 兼容性总表
 
-> 最后核验：2026-10-21 · 覆盖 99 款工具、协议、平台与开发框架（含 1 项停运历史资料）
+> 目录更新：2026-11-30 · 覆盖 108 款工具、协议、平台与开发框架（含 1 项停运历史资料）
 
 > [!NOTE]
 > 本文适用于任何符合对应协议的 API。还没有测试 Key 时，可查看 [教程配套 API](https://www.nexotoken.net/?ref=github)。
@@ -10,6 +10,23 @@
 这张表回答三个问题：**该选哪个工具、它需要什么协议、接入后哪些能力还要单独验证。**“支持自定义 API”只代表存在配置入口，不代表聊天、图片、工具调用、知识库和 Agent 全部兼容。
 
 ## 1. 一眼选工具
+
+### 2026 年 11 月新增内容的接入边界
+
+新增内容涵盖上下文数据库、网页协议与训练环境，不能共用一种 Key 或一种兼容性结论。
+
+- [DeepSeek SuperAgent 中文教程：安装、GitHub 接单与安全验收](../coding-tools/deepseek-superagent.md)
+- [OpenViking 中文教程：上下文数据库、长期记忆与 CLI 入门](../developer-integration/openviking.md)
+- [PageIndex 中文教程：无向量 RAG、本地 PDF 索引与证据验证](../self-hosted/pageindex.md)
+- [Hermes Agent 中文教程：安装、自定义模型、长期记忆与安全配置](../self-hosted/hermes-agent.md)
+- [DeerFlow 中文教程：Docker 部署、模型配置、沙箱与多 Agent 验收](../self-hosted/deerflow.md)
+- [AG-UI 1.0 中文教程：Agent 事件流、工具进度与前端接入](../developer-integration/ag-ui.md)
+- [WebMCP 中文教程：给网页注册 AI 工具与渐进增强](../developer-integration/webmcp.md)
+- [MCP 2026 年 11 月更新：Events、Skills 与文件传输怎么跟进](../basics/mcp-extensions-2026-11.md)
+- [GEPA 中文教程：用评测反馈优化 Prompt 与 Agent](../developer-integration/gepa.md)
+- [Agent Lightning v1 中文教程：Agent 强化学习、Calc-X 与 Score Centering](../developer-integration/agent-lightning.md)
+
+MCP 扩展不重复计作一个新工具。具体能力、成熟度与验证边界见各篇。
 
 ### 2026 年 10 月新增工具的接入边界
 

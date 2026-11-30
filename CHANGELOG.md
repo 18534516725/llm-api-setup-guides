@@ -2,6 +2,13 @@
 
 本项目使用日期记录文档批次。产品界面和 API 能力变化很快，具体教程中的“最后核验”日期比本页更重要。
 
+## 2026-11-30
+
+- 新增 10 篇：DeepSeek SuperAgent、OpenViking、PageIndex、Hermes Agent、DeerFlow、AG-UI 1.0、WebMCP、MCP 11 月扩展、GEPA、Agent Lightning；
+- 同步导航、首页、README、总目录与兼容性表，当前共 149 篇中文文档，覆盖 108 款工具、协议、平台与框架；
+- 区分研究原型、Beta、草案、稳定规范与开发文档，不编造性能、搜索量或付费实测结果；
+- 本批按用户要求由 Codex 直接撰写，核对官方资料并执行静态检查及严格构建；未执行真实账号、付费模型或 GPU 训练的端到端测试。
+
 ## 2026-11-19
 
 - 修复 Chat 冒烟示例将 MODEL_ID 当作字面量发送的问题，使用 Python 安全生成 JSON，新增替身 curl 离线回归并纳入文档质量检查；
