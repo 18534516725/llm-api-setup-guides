@@ -23,3 +23,13 @@
   <meta name="twitter:description" content="{% if page and page.meta.description %}{{ page.meta.description }}{% else %}{{ config.site_description }}{% endif %}">
   <meta name="twitter:image" content="{{ config.site_url }}assets/images/social-preview.png">
 {% endblock %}
+
+{% block content %}
+  {{ super() }}
+  {% if page and page.file.src_uri.endswith('.md') and not page.is_homepage %}
+    <nav class="admonition note" aria-label="NexoToken 模型与费用">
+      <p class="admonition-title">接入前核对模型与费用</p>
+      <p>在 <a href="https://www.nexotoken.net/official/models">NexoToken 模型广场</a>确认可用模型和接口协议，再到 <a href="https://www.nexotoken.net/official/pricing">模型价格与计费说明</a>核对计费单位和单价。</p>
+    </nav>
+  {% endif %}
+{% endblock %}
