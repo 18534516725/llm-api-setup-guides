@@ -2,6 +2,11 @@
 
 本项目使用日期记录文档批次。产品界面和 API 能力变化很快，具体教程中的“最后核验”日期比本页更重要。
 
+## 2026-12-24
+
+- 增加 50 篇专项教程，现有 199 篇中文分类文档。首页、总目录、兼容性表和侧栏同步更新。
+- 新增教程依据公开资料编写，文中的示例和预期结果不代表生产环境实测。
+
 ## 2026-11-30
 
 - 新增 10 篇：DeepSeek SuperAgent、OpenViking、PageIndex、Hermes Agent、DeerFlow、AG-UI 1.0、WebMCP、MCP 11 月扩展、GEPA、Agent Lightning；

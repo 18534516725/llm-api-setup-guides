@@ -1,6 +1,6 @@
 ---
 title: 中文 AI API 接入教程
-description: 149 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Claude Code 与主流工具配置和排错教程。
+description: 199 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Claude Code 与主流工具配置和排错教程。
 ---
 
 # 中文 AI API 接入教程
@@ -11,7 +11,7 @@ description: 149 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Clau
 
 ## 一把 Key，接入你真正使用的 AI 工具
 
-这里整理了 **149 篇中文实操文档**，覆盖 AI 编程工具、Agent 协议、本地模型、聊天客户端、开发框架、知识库、自动化平台、可观测性与自动化评测。每篇教程都从安装讲到首次请求，并把密钥安全、MCP 权限、401、404、429、协议不匹配和流式输出等高频问题讲清楚。
+这里整理了 **199 篇中文实操文档**，覆盖 AI 编程工具、Agent 协议、本地模型、聊天客户端、开发框架、知识库、自动化平台、可观测性与自动化评测。每篇教程都从安装讲到首次请求，并把密钥安全、MCP 权限、401、404、429、协议不匹配和流式输出等高频问题讲清楚。
 
 <div class="hero__actions">
   <a class="md-button md-button--primary" href="教程总目录/">浏览全部教程</a>
@@ -22,9 +22,21 @@ description: 149 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Clau
 
 <div class="trust-row" markdown>
 
-**149 篇中文文档** · **108 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
+**199 篇中文文档** · **109 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
 
 </div>
+
+## 2026 年 12 月专题教程
+
+- **AI 编程工具**（10 篇） · [项目指令、钩子和权限](coding-tools/codex-project-instructions.md)
+- **开发集成**（10 篇） · [技能、协议与工作流](developer-integration/mcp-tool-output.md)
+- **本地模型**（10 篇） · [本地推理](local-models/llama-server-template.md)
+- **自托管与知识库**（10 篇） · [自托管服务](self-hosted/astrbot-docker-ollama.md)
+- **文档解析**（5 篇） · [文档解析](document-processing/mineru-table-audit.md)
+- **网页采集**（2 篇） · [网页采集](data-collection/crawl4ai-pruning.md)
+- **API 测试**（3 篇） · [评测与观测](api-testing/structured-output-null.md)
+
+[查看本批全部 50 篇教程](教程总目录.md)
 
 ## 2026 年 11 月更新：10 篇 Agent 与前沿技术教程
 

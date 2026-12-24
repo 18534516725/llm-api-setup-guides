@@ -1,5 +1,5 @@
 site_name: NexoToken AI API 中转与工具配置教程
-site_description: 149 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
+site_description: 199 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
 site_author: NexoToken
 site_url: https://docs.nexotoken.net/
 repo_name: 18534516725/llm-api-setup-guides
@@ -125,6 +125,16 @@ nav:
       - AI 编程用量与成本: basics/ai-coding-usage-cost.md
       - 通用排错手册: basics/troubleshooting.md
   - AI 编程工具:
+      - "Codex AGENTS.md 加载路径验证": coding-tools/codex-project-instructions.md
+      - "Codex exec 非交互输出与 CI 结果验收：如何把终端输出变成可检查的工件": coding-tools/codex-noninteractive.md
+      - "git worktree list --porcelain 状态识别指南": coding-tools/codex-worktrees.md
+      - "Codex config.toml 中 model_provider 与 model_providers 键名必须一致": coding-tools/codex-provider-selection.md
+      - "Claude Code 项目 CLAUDE.md 与 .claude/rules/ 路径核查": coding-tools/claude-code-memory-files.md
+      - "Claude Code 钩子 matcher 匹配的是工具名，不是文件路径": coding-tools/claude-code-hooks-format.md
+      - "Claude Code 子代理只读工具配置审查指南": coding-tools/claude-code-subagents.md
+      - "OpenCode 中模型选择器 /models 的可见性规则": coding-tools/opencode-model-switch.md
+      - "OpenCode 中 Plan 与 Build 的协作指南": coding-tools/opencode-agent-mode.md
+      - "Cursor 插件目录启用前的只读清单核对": coding-tools/cursor-plugin-manifest.md
       - DeepSeek SuperAgent: coding-tools/deepseek-superagent.md
       - REA 逆向分析: coding-tools/rea.md
       - Superpowers 开发工作流: coding-tools/superpowers.md
@@ -161,6 +171,16 @@ nav:
       - goose: coding-tools/goose.md
       - Roo Code（历史资料）: coding-tools/roo-code.md
   - 本地模型:
+      - "llama-server 槽位状态查询与排队行为": local-models/llama-server-slots.md
+      - "llama-server 工具调用输出成纯文本时的聊天模板排查": local-models/llama-server-template.md
+      - "Ollama keep_alive 卸载验证与首字延迟观察": local-models/ollama-keep-alive.md
+      - "Ollama 调整上下文长度后如何核对生效": local-models/ollama-modelfile.md
+      - "Ollama 结构化输出提取发票字段：空值与空串的处理办法": local-models/ollama-json-schema.md
+      - "LM Studio 启用认证后 401 的手工定位思路": local-models/lm-studio-auth.md
+      - "vLLM 前缀缓存适用的对话任务场景分析": local-models/vllm-prefix-cache.md
+      - "vLLM 结构化输出：choice 枚举约束与 JSON 校验的边界": local-models/vllm-structured-output.md
+      - "ollama-离线视觉能力手动检查指南": local-models/ollama-vision-input.md
+      - "Apple Silicon 用 MLX LM 启动本地推理服务并验证接口": local-models/mlx-lm-local.md
       - Ollama: local-models/ollama.md
       - LM Studio: local-models/lm-studio.md
       - llama.cpp / llama-server: local-models/llama-cpp-server.md
@@ -180,6 +200,16 @@ nav:
       - ChatWise: chat-clients/chatwise.md
       - SillyTavern: chat-clients/sillytavern.md
   - 开发集成:
+      - "Agent Skills SKILL.md 手动检查指南": developer-integration/skills-trigger-eval.md
+      - "Agent Skills 渐进加载排查：SKILL.md 拆分与本地校验": developer-integration/skills-context-budget.md
+      - "MCP stdio 服务器把日志写进 stdout 导致客户端解析失败：复现与分流做法": developer-integration/mcp-stdio-debug.md
+      - "MCP Streamable HTTP 会话丢失与重连状态迁移": developer-integration/mcp-streamable-http.md
+      - "MCP 工具 structuredContent 与文本兼容测试": developer-integration/mcp-tool-output.md
+      - "LangGraph 中断恢复导致节点重跑与副作用重复的排查教程": developer-integration/langgraph-interrupt-replay.md
+      - "LangGraph 同一 thread_id 串话排查：检查点隔离最小实验": developer-integration/langgraph-thread-state.md
+      - "LangChain 结构化输出的手动检查指南": developer-integration/langchain-schema-output.md
+      - "手动检查指南：OpenAI Agents SDK 中 Handoffs 与 Agents as tools 如何选择": developer-integration/openai-agents-handoffs.md
+      - "Pydantic AI 单元测试：TestModel 不会自动隔离外部工具调用": developer-integration/pydantic-ai-testmodel.md
       - OpenViking: developer-integration/openviking.md
       - AG-UI 1.0: developer-integration/ag-ui.md
       - WebMCP: developer-integration/webmcp.md
@@ -213,6 +243,16 @@ nav:
       - Browser Use: developer-integration/browser-use.md
       - Daytona: developer-integration/daytona.md
   - 自托管与知识库:
+      - "AstrBot 容器连不上宿主机 Ollama：先分清 localhost 与 host.docker.internal": self-hosted/astrbot-docker-ollama.md
+      - "AstrBot 容器连接同 Compose 内模型服务的网络配置": self-hosted/astrbot-compose-dns.md
+      - "Open WebUI 升级前的隔离验收设计：数据卷与恢复判据": self-hosted/open-webui-data-volume.md
+      - "LiteLLM Proxy 重试与统计口径手动核对指南": self-hosted/litellm-routing.md
+      - "LightRAG local、global、hybrid 查询模式适用场景详解": self-hosted/lightrag-query-modes.md
+      - "LightRAG 换 Embedding 模型后维度不匹配：停服重建与验收": self-hosted/lightrag-embedding-migration.md
+      - "PageIndex PDF 手动页码定位指南": self-hosted/pageindex-citation.md
+      - "hermes-agent-人工验收指南": self-hosted/hermes-project-skills.md
+      - "OpenClaw 私聊会话隔离范围的手动检查指南": self-hosted/openclaw-session-scope.md
+      - "在 OpenClaw 定时任务排查中读懂带时区的时间戳（手动检查指南）": self-hosted/openclaw-cron.md
       - PageIndex: self-hosted/pageindex.md
       - Hermes Agent: self-hosted/hermes-agent.md
       - DeerFlow: self-hosted/deerflow.md
@@ -229,11 +269,18 @@ nav:
       - LangBot: self-hosted/langbot.md
       - LiteLLM Proxy: self-hosted/litellm-proxy.md
   - 文档解析:
+      - "如何手工检查 MinerU 长表格跨页漏行": document-processing/mineru-table-audit.md
+      - "MinerU 扫描版 PDF 的 OCR 质量人工复核指南": document-processing/mineru-ocr-quality.md
+      - "PDF 章节标题核验：同名小节定位与排查指南": document-processing/pdf-heading-order.md
+      - "MarkItDown 批量转换前检测同名输出文件覆盖": document-processing/markitdown-batch.md
+      - "GitHub 中文开发手册：Docling 与 MinerU 解析结果对知识库检索影响的手动检查指南": document-processing/pdf-rag-eval.md
       - MinerU 4 PDF 与 OCR: document-processing/mineru.md
       - Docling 结构化解析: document-processing/docling.md
       - MarkItDown 格式转换: document-processing/markitdown.md
       - PDF 解析工具选型: document-processing/pdf-parser-comparison.md
   - 网页采集:
+      - "Crawl4AI raw_markdown 与 fit_markdown 离线对比：保留正文、筛掉噪声": data-collection/crawl4ai-pruning.md
+      - "相对链接修复：用 urljoin 处理 Markdown 文档中的路径跳转": data-collection/markdown-link-resolution.md
       - Firecrawl API: data-collection/firecrawl.md
       - Crawl4AI 本地采集: data-collection/crawl4ai.md
       - 采集与浏览器工具选型: data-collection/crawler-comparison.md
@@ -246,6 +293,9 @@ nav:
       - Pot 划词翻译: productivity-tools/pot.md
       - Obsidian Copilot: productivity-tools/obsidian-copilot.md
   - API 测试:
+      - "用 Python 标准库解析 JSON Lines：区分单行与多行数据": api-testing/jsonl-stream-fixture.md
+      - "JSON 对象中字段缺失、null、空字符串、零值的区别与验收": api-testing/structured-output-null.md
+      - "AI 流式响应中文乱码：UTF-8 增量解码器的使用": api-testing/unicode-chunk-boundaries.md
       - 分类说明: api-testing/README.md
       - curl API 冒烟测试: api-testing/curl-openai-compatible-smoke-test.md
       - AI API 契约测试: api-testing/api-contract-smoke-test.md
