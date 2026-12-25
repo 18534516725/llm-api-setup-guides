@@ -1,6 +1,6 @@
 ---
 title: 中文 AI API 接入教程
-description: 199 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Claude Code 与主流工具配置和排错教程。
+description: 202 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Claude Code 与主流工具配置和排错教程。
 ---
 
 # 中文 AI API 接入教程
@@ -11,7 +11,7 @@ description: 199 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Clau
 
 ## 一把 Key，接入你真正使用的 AI 工具
 
-这里整理了 **199 篇中文实操文档**，覆盖 AI 编程工具、Agent 协议、本地模型、聊天客户端、开发框架、知识库、自动化平台、可观测性与自动化评测。每篇教程都从安装讲到首次请求，并把密钥安全、MCP 权限、401、404、429、协议不匹配和流式输出等高频问题讲清楚。
+这里整理了 **202 篇中文实操文档**，覆盖 AI 编程工具、Agent 协议、本地模型、聊天客户端、开发框架、知识库、自动化平台、可观测性与自动化评测。每篇教程都从安装讲到首次请求，并把密钥安全、MCP 权限、401、404、429、协议不匹配和流式输出等高频问题讲清楚。
 
 <div class="hero__actions">
   <a class="md-button md-button--primary" href="教程总目录/">浏览全部教程</a>
@@ -22,9 +22,15 @@ description: 199 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Clau
 
 <div class="trust-row" markdown>
 
-**199 篇中文文档** · **109 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
+**202 篇中文文档** · **109 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
 
 </div>
+
+## 2026 年 12 月 25 日更新
+
+- [Codex CLI 0.180.0：TUI 实时追踪长时间运行的 MCP 工具调用](coding-tools/codex-mcp-task-progress.md)
+- [LiteLLM /v1/responses 多步函数工具 Invalid signature in thinking block（v1.115.1 含修复）](self-hosted/litellm-responses-thinking.md)
+- [NVIDIA Nemotron Labs Cascade 3 30B A3B 关闭思考仍出现 think 标签：只核验模板末尾](local-models/nemotron-cascade-thinking.md)
 
 ## 2026 年 12 月专题教程
 

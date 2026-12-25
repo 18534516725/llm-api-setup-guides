@@ -1,5 +1,5 @@
 site_name: NexoToken AI API 中转与工具配置教程
-site_description: 199 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
+site_description: 202 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
 site_author: NexoToken
 site_url: https://docs.nexotoken.net/
 repo_name: 18534516725/llm-api-setup-guides
@@ -127,6 +127,7 @@ nav:
   - AI 编程工具:
       - "Codex AGENTS.md 加载路径验证": coding-tools/codex-project-instructions.md
       - "Codex exec 非交互输出与 CI 结果验收：如何把终端输出变成可检查的工件": coding-tools/codex-noninteractive.md
+      - "Codex CLI 0.180.0：TUI 实时追踪长时间运行的 MCP 工具调用": coding-tools/codex-mcp-task-progress.md
       - "git worktree list --porcelain 状态识别指南": coding-tools/codex-worktrees.md
       - "Codex config.toml 中 model_provider 与 model_providers 键名必须一致": coding-tools/codex-provider-selection.md
       - "Claude Code 项目 CLAUDE.md 与 .claude/rules/ 路径核查": coding-tools/claude-code-memory-files.md
@@ -186,6 +187,7 @@ nav:
       - llama.cpp / llama-server: local-models/llama-cpp-server.md
       - LocalAI: local-models/localai.md
       - vLLM: local-models/vllm.md
+      - "NVIDIA Nemotron Labs Cascade 3 30B A3B 关闭思考仍出现 think 标签：只核验模板末尾": local-models/nemotron-cascade-thinking.md
       - SGLang: local-models/sglang.md
       - Xinference: local-models/xinference.md
   - 聊天客户端:
@@ -268,6 +270,7 @@ nav:
       - AstrBot: self-hosted/astrbot.md
       - LangBot: self-hosted/langbot.md
       - LiteLLM Proxy: self-hosted/litellm-proxy.md
+      - "LiteLLM /v1/responses 多步函数工具 Invalid signature in thinking block（v1.115.1 含修复）": self-hosted/litellm-responses-thinking.md
   - 文档解析:
       - "如何手工检查 MinerU 长表格跨页漏行": document-processing/mineru-table-audit.md
       - "MinerU 扫描版 PDF 的 OCR 质量人工复核指南": document-processing/mineru-ocr-quality.md

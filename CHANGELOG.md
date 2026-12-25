@@ -2,6 +2,14 @@
 
 本项目使用日期记录文档批次。产品界面和 API 能力变化很快，具体教程中的“最后核验”日期比本页更重要。
 
+## 2026-12-25
+
+新增 3 篇教程，现有 202 篇中文分类文档。
+
+- [Codex CLI 0.180.0：TUI 实时追踪长时间运行的 MCP 工具调用](./guides/coding-tools/codex-mcp-task-progress.md)
+- [LiteLLM /v1/responses 多步函数工具 Invalid signature in thinking block（v1.115.1 含修复）](./guides/self-hosted/litellm-responses-thinking.md)
+- [NVIDIA Nemotron Labs Cascade 3 30B A3B 关闭思考仍出现 think 标签：只核验模板末尾](./guides/local-models/nemotron-cascade-thinking.md)
+
 ## 2026-12-24
 
 - 增加 50 篇专项教程，现有 199 篇中文分类文档。首页、总目录、兼容性表和侧栏同步更新。

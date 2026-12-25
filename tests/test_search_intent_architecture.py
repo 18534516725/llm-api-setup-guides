@@ -48,7 +48,7 @@ def test_pillar_is_registered_in_every_public_entry_point():
 
 def test_public_document_count_is_synchronized():
     public_guides = list((ROOT / "guides").glob("*/*.md"))
-    assert len(public_guides) == 199
+    assert len(public_guides) == 202
     for relative in [
         "README.md",
         "guides/index.md",
