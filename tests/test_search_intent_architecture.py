@@ -48,7 +48,7 @@ def test_pillar_is_registered_in_every_public_entry_point():
 
 def test_public_document_count_is_synchronized():
     public_guides = list((ROOT / "guides").glob("*/*.md"))
-    assert len(public_guides) == 202
+    assert len(public_guides) == 205
     for relative in [
         "README.md",
         "guides/index.md",
@@ -57,8 +57,8 @@ def test_public_document_count_is_synchronized():
         "mkdocs.yml",
     ]:
         assert f"{len(public_guides)} 篇中文" in read(relative), f"{relative} 文档数量未同步"
-    assert "109 款工具" in read("README.md")
-    assert "109 款工具" in read("guides/index.md")
+    assert "110 款工具" in read("README.md")
+    assert "110 款工具" in read("guides/index.md")
 
 
 def test_each_high_intent_query_has_one_metadata_rich_owner_page():

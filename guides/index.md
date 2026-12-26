@@ -1,6 +1,6 @@
 ---
 title: 中文 AI API 接入教程
-description: 202 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Claude Code 与主流工具配置和排错教程。
+description: 205 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Claude Code 与主流工具配置和排错教程。
 ---
 
 # 中文 AI API 接入教程
@@ -11,7 +11,7 @@ description: 202 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Clau
 
 ## 一把 Key，接入你真正使用的 AI 工具
 
-这里整理了 **202 篇中文实操文档**，覆盖 AI 编程工具、Agent 协议、本地模型、聊天客户端、开发框架、知识库、自动化平台、可观测性与自动化评测。每篇教程都从安装讲到首次请求，并把密钥安全、MCP 权限、401、404、429、协议不匹配和流式输出等高频问题讲清楚。
+这里整理了 **205 篇中文实操文档**，覆盖 AI 编程工具、Agent 协议、本地模型、聊天客户端、开发框架、知识库、自动化平台、可观测性与自动化评测。每篇教程都从安装讲到首次请求，并把密钥安全、MCP 权限、401、404、429、协议不匹配和流式输出等高频问题讲清楚。
 
 <div class="hero__actions">
   <a class="md-button md-button--primary" href="教程总目录/">浏览全部教程</a>
@@ -22,9 +22,15 @@ description: 202 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Clau
 
 <div class="trust-row" markdown>
 
-**202 篇中文文档** · **109 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
+**205 篇中文文档** · **110 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
 
 </div>
+
+## 2026 年 12 月 26 日更新
+
+- [Open Code Review 的 max_retries 设为 1，为什么一次评审能发出四次请求？](coding-tools/open-code-review-max-retries.md)
+- [GLM-5.4 转换后只剩一个 EOS ID？用 Python 核对三处停止标记](local-models/glm54-eos-token-audit.md)
+- [Claude API 返回 HTTP 200 后仍报错，怎样判断流式响应是否完整？](basics/claude-api-error-stage.md)
 
 ## 2026 年 12 月 25 日更新
 

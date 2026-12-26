@@ -1,5 +1,5 @@
 site_name: NexoToken AI API 中转与工具配置教程
-site_description: 202 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
+site_description: 205 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
 site_author: NexoToken
 site_url: https://docs.nexotoken.net/
 repo_name: 18534516725/llm-api-setup-guides
@@ -104,6 +104,7 @@ nav:
       - AI API 预算估算: basics/api-budget-estimation.md
       - API Key 泄露处置: basics/api-key-leak-response.md
       - SSE 流式响应排查: basics/sse-streaming-debug.md
+      - "Claude API 返回 HTTP 200 后仍报错，怎样判断流式响应是否完整？": basics/claude-api-error-stage.md
       - Tool Calling 兼容性: basics/tool-calling-compatibility.md
       - API 上线前健康检查: basics/api-health-check.md
       - Embedding 与 Rerank API: basics/embeddings-rerank-api.md
@@ -143,6 +144,7 @@ nav:
       - Repomix 代码上下文: coding-tools/repomix.md
       - Context7 版本文档: coding-tools/context7.md
       - Claude Code: coding-tools/claude-code.md
+      - "Open Code Review 的 max_retries 设为 1，为什么一次评审能发出四次请求？": coding-tools/open-code-review-max-retries.md
       - Claude Code 权限与工具: coding-tools/claude-code-permissions.md
       - Claude Code 进阶: coding-tools/claude-code-advanced.md
       - Codex CLI: coding-tools/codex-cli.md
@@ -187,6 +189,7 @@ nav:
       - llama.cpp / llama-server: local-models/llama-cpp-server.md
       - LocalAI: local-models/localai.md
       - vLLM: local-models/vllm.md
+      - "GLM-5.4 转换后只剩一个 EOS ID？用 Python 核对三处停止标记": local-models/glm54-eos-token-audit.md
       - "NVIDIA Nemotron Labs Cascade 3 30B A3B 关闭思考仍出现 think 标签：只核验模板末尾": local-models/nemotron-cascade-thinking.md
       - SGLang: local-models/sglang.md
       - Xinference: local-models/xinference.md

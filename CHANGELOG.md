@@ -2,6 +2,14 @@
 
 本项目使用日期记录文档批次。产品界面和 API 能力变化很快，具体教程中的“最后核验”日期比本页更重要。
 
+## 2026-12-26
+
+新增 3 篇教程，现有 205 篇中文分类文档。
+
+- [Open Code Review 的 max_retries 设为 1，为什么一次评审能发出四次请求？](./guides/coding-tools/open-code-review-max-retries.md)
+- [GLM-5.4 转换后只剩一个 EOS ID？用 Python 核对三处停止标记](./guides/local-models/glm54-eos-token-audit.md)
+- [Claude API 返回 HTTP 200 后仍报错，怎样判断流式响应是否完整？](./guides/basics/claude-api-error-stage.md)
+
 ## 2026-12-25
 
 新增 3 篇教程，现有 202 篇中文分类文档。
