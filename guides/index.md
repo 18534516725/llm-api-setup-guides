@@ -1,6 +1,6 @@
 ---
 title: 中文 AI API 接入教程
-description: 205 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Claude Code 与主流工具配置和排错教程。
+description: 208 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Claude Code 与主流工具配置和排错教程。
 ---
 
 # 中文 AI API 接入教程
@@ -11,7 +11,7 @@ description: 205 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Clau
 
 ## 一把 Key，接入你真正使用的 AI 工具
 
-这里整理了 **205 篇中文实操文档**，覆盖 AI 编程工具、Agent 协议、本地模型、聊天客户端、开发框架、知识库、自动化平台、可观测性与自动化评测。每篇教程都从安装讲到首次请求，并把密钥安全、MCP 权限、401、404、429、协议不匹配和流式输出等高频问题讲清楚。
+这里整理了 **208 篇中文实操文档**，覆盖 AI 编程工具、Agent 协议、本地模型、聊天客户端、开发框架、知识库、自动化平台、可观测性与自动化评测。每篇教程都从安装讲到首次请求，并把密钥安全、MCP 权限、401、404、429、协议不匹配和流式输出等高频问题讲清楚。
 
 <div class="hero__actions">
   <a class="md-button md-button--primary" href="教程总目录/">浏览全部教程</a>
@@ -22,9 +22,15 @@ description: 205 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Clau
 
 <div class="trust-row" markdown>
 
-**205 篇中文文档** · **110 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
+**208 篇中文文档** · **111 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
 
 </div>
+
+## 2026 年 12 月 27 日更新
+
+- [Horizon 2.0 的 RSS 分错栏目，怎样设置 profile 和回退顺序？](automation-platforms/horizon-profile-routing.md)
+- [Hy4.1-flash 的 no_think 没生效？检查参数层级和工具重试分支](local-models/hy41-flash-no-think.md)
+- [vLLM 首字延迟怎么查？复算 TTFT 的 P99，避免混用秒和毫秒](local-models/vllm-ttft-percentiles.md)
 
 ## 2026 年 12 月 26 日更新
 

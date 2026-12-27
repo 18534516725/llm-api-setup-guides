@@ -2,6 +2,14 @@
 
 本项目使用日期记录文档批次。产品界面和 API 能力变化很快，具体教程中的“最后核验”日期比本页更重要。
 
+## 2026-12-27
+
+新增 3 篇教程，现有 208 篇中文分类文档。
+
+- [Horizon 2.0 的 RSS 分错栏目，怎样设置 profile 和回退顺序？](./guides/automation-platforms/horizon-profile-routing.md)
+- [Hy4.1-flash 的 no_think 没生效？检查参数层级和工具重试分支](./guides/local-models/hy41-flash-no-think.md)
+- [vLLM 首字延迟怎么查？复算 TTFT 的 P99，避免混用秒和毫秒](./guides/local-models/vllm-ttft-percentiles.md)
+
 ## 2026-12-26
 
 新增 3 篇教程，现有 205 篇中文分类文档。

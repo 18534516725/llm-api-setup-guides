@@ -1,5 +1,5 @@
 site_name: NexoToken AI API 中转与工具配置教程
-site_description: 205 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
+site_description: 208 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
 site_author: NexoToken
 site_url: https://docs.nexotoken.net/
 repo_name: 18534516725/llm-api-setup-guides
@@ -181,6 +181,7 @@ nav:
       - "Ollama 结构化输出提取发票字段：空值与空串的处理办法": local-models/ollama-json-schema.md
       - "LM Studio 启用认证后 401 的手工定位思路": local-models/lm-studio-auth.md
       - "vLLM 前缀缓存适用的对话任务场景分析": local-models/vllm-prefix-cache.md
+      - "vLLM 首字延迟怎么查？复算 TTFT 的 P99，避免混用秒和毫秒": local-models/vllm-ttft-percentiles.md
       - "vLLM 结构化输出：choice 枚举约束与 JSON 校验的边界": local-models/vllm-structured-output.md
       - "ollama-离线视觉能力手动检查指南": local-models/ollama-vision-input.md
       - "Apple Silicon 用 MLX LM 启动本地推理服务并验证接口": local-models/mlx-lm-local.md
@@ -192,6 +193,7 @@ nav:
       - "GLM-5.4 转换后只剩一个 EOS ID？用 Python 核对三处停止标记": local-models/glm54-eos-token-audit.md
       - "NVIDIA Nemotron Labs Cascade 3 30B A3B 关闭思考仍出现 think 标签：只核验模板末尾": local-models/nemotron-cascade-thinking.md
       - SGLang: local-models/sglang.md
+      - "Hy4.1-flash 的 no_think 没生效？检查参数层级和工具重试分支": local-models/hy41-flash-no-think.md
       - Xinference: local-models/xinference.md
   - 聊天客户端:
       - Cherry Studio: chat-clients/cherry-studio.md
@@ -292,6 +294,7 @@ nav:
       - 采集与浏览器工具选型: data-collection/crawler-comparison.md
   - 自动化平台:
       - n8n: automation-platforms/n8n.md
+      - "Horizon 2.0 的 RSS 分错栏目，怎样设置 profile 和回退顺序？": automation-platforms/horizon-profile-routing.md
       - Flowise: automation-platforms/flowise.md
       - Langflow: automation-platforms/langflow.md
   - 效率工具:

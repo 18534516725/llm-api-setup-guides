@@ -1,6 +1,6 @@
 # 主流 AI 工具自定义 API 兼容性总表
 
-> 目录更新：2026-12-26 · 覆盖 110 款工具、协议、平台与开发框架（含 1 项停运历史资料）
+> 目录更新：2026-12-27 · 覆盖 111 款工具、协议、平台与开发框架（含 1 项停运历史资料）
 
 > [!NOTE]
 > 本文适用于任何符合对应协议的 API。还没有测试 Key 时，可查看 [教程配套 API](https://www.nexotoken.net/?ref=github)。
@@ -10,6 +10,12 @@
 这张表回答三个问题：**该选哪个工具、它需要什么协议、接入后哪些能力还要单独验证。**“支持自定义 API”只代表存在配置入口，不代表聊天、图片、工具调用、知识库和 Agent 全部兼容。
 
 ## 1. 一眼选工具
+
+### 2026 年 12 月 27 日更新
+
+- [Horizon 2.0 的 RSS 分错栏目，怎样设置 profile 和回退顺序？](../automation-platforms/horizon-profile-routing.md)
+- [Hy4.1-flash 的 no_think 没生效？检查参数层级和工具重试分支](../local-models/hy41-flash-no-think.md)
+- [vLLM 首字延迟怎么查？复算 TTFT 的 P99，避免混用秒和毫秒](../local-models/vllm-ttft-percentiles.md)
 
 ### 2026 年 12 月 26 日更新
 
@@ -229,6 +235,7 @@ MCP 扩展不重复计作一个新工具。具体能力、成熟度与验证边�
 
 | 工具 | 定位 | 兼容入口 | 关键提醒 |
 |---|---|---|---|
+| [Horizon](../automation-platforms/horizon-profile-routing.md) | AI 资讯筛选 | 来源条目的 profile | 固定路由跳过栏目匹配，仍需分别核对评分与去重 |
 | n8n | 业务自动化与 Webhook | OpenAI 凭据 / 节点 Base URL | 凭据、聊天、Embedding、Webhook 鉴权和执行数据保留分别设置 |
 | Flowise | Chatflow / Agentflow | ChatOpenAI / Embedding 节点 | 凭据加密、数据库持久化和已发布 Flow API Key 必须配置 |
 | Langflow | 可视化 AI Flow | OpenAI 兼容组件 | Chat 与 Embedding 组件独立，Webhook 和 API 需额外认证 |
