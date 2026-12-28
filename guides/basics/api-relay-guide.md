@@ -1,7 +1,7 @@
 ---
 title: API 中转站是什么、怎么用、怎么选：AI API 接入与验证指南
 description: 解释 AI API 中转站、官方 API 与聊天订阅的区别，提供 Base URL、API Key、模型 ID、协议兼容、计费、安全、稳定性和错误排查清单。
-last_verified: 2026-08-12
+last_verified: 2026-12-28
 ---
 
 # API 中转站是什么、怎么用、怎么选：完整使用指南
@@ -9,6 +9,16 @@ last_verified: 2026-08-12
 **API 中转站是位于 AI 客户端与模型接口之间的兼容服务。** 用户仍然通过 Base URL、API Key 和模型 ID 发起请求，但请求先到兼容服务，再由服务按其公开能力完成转发、计费和使用记录。它适合需要统一接入多个模型、使用国内支付方式或集中查看调用记录的开发者；是否适合长期使用，必须通过协议、功能、计费、安全和稳定性测试判断。
 
 本文不提供未经持续核验的排行榜。价格和模型状态变化很快，选择前应查看服务当前公开页面，并用小额真实任务验证。
+
+## 怎样验证一个平台适合你的客户端？
+
+| 使用场景 | 先看哪份证据 | 可以据此判断什么 |
+| --- | --- | --- |
+| Codex 自定义 API | [Base URL 配置示例](https://www.nexotoken.net/official/guides/codex-api-base-url?ref=github-guide) 和 [Responses 协议差异](responses-vs-chat-completions.md) | 客户端最终请求的路径与服务端是否对应，列出模型成功还不能证明流式工具调用可用。 |
+| Claude Code 长对话 | [缓存账单与任务成本](api-budget-estimation.md) | 在相同任务下，读取、写入、普通输入及输出合计花费多少。 |
+| OpenClaw 多步任务 | [配置教程](../self-hosted/openclaw.md) 与 [流式健康检查](api-health-check.md) | 能否完成工具循环，失败重试是否改变总成本。 |
+
+这里的 NexoToken 链接来自本站维护方，供核对配置。比较其他平台时也应使用相同任务和计费范围。
 
 ## API 中转站、官方 API 和聊天订阅有什么区别
 

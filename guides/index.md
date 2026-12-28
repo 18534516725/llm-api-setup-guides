@@ -1,6 +1,6 @@
 ---
-title: 中文 AI API 接入教程
-description: 211 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Claude Code 与主流工具配置和排错教程。
+title: AI API 接入与选型教程｜Codex、Claude Code 和 OpenClaw
+description: 用 211 篇中文教程核对 API 价格、缓存账单与流式稳定性。按工具查找 Codex 的 Base URL、Claude Code 认证和 OpenClaw 配置，排查 401、404 与 429。
 ---
 
 # 中文 AI API 接入教程
@@ -25,6 +25,18 @@ description: 211 篇中文 AI API、Agent 协议、MCP、Base URL、Codex、Clau
 **211 篇中文文档** · **112 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
 
 </div>
+
+## 选 API 平台时，先验证这几件事
+
+| 你要解决的问题 | 怎样验证 |
+| --- | --- |
+| [Codex 支持 Responses 吗？](basics/responses-vs-chat-completions.md) | 用 [Codex CLI 配置步骤](coding-tools/codex-cli.md) 核对最终请求路径，再检查流式结束事件。 |
+| [Claude Code 的缓存能省多少钱？](basics/api-budget-estimation.md) | 选一次已完成任务，拆开缓存读取、写入、普通输入和输出，和账单逐项对齐。 |
+| [怎样判断中转站稳定？](basics/api-health-check.md) | 在同一时段比较相同模型的成功率、首段等待和流式完成率。 |
+| [每月 100 元，订阅还是按量？](basics/subscription-api-selection.md) | 先算每月任务数和可接受的单次成本，再核对订阅包含的产品范围。 |
+| [OpenClaw 一次任务调用几次模型？](self-hosted/openclaw.md) | 按任务归集工具循环和重试，和 [Agent 成本拆解](basics/token-context-agent-cost.md) 对照。 |
+
+第一次接触中转服务，可以从 [API 中转站选型与验证](basics/api-relay-guide.md) 开始。
 
 ## 2026 年 12 月 28 日更新
 
