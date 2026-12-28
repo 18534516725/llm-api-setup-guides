@@ -2,6 +2,14 @@
 
 本项目使用日期记录文档批次。产品界面和 API 能力变化很快，具体教程中的“最后核验”日期比本页更重要。
 
+## 2026-12-28
+
+新增 3 篇教程，现有 211 篇中文分类文档。
+
+- [TinyASR 中文语音包下载后校验失败？先分清运行包和训练权重](./guides/local-models/tinyasr-zh-runtime.md)
+- [Codex CLI 的 --effort 怎么用？分别检查 exec 和 review](./guides/coding-tools/codex-cli-effort.md)
+- [缓存命中率从 90% 提到 95%，Agent 成本能减半吗？](./guides/basics/cache-hit-task-cost.md)
+
 ## 2026-12-27
 
 新增 3 篇教程，现有 208 篇中文分类文档。

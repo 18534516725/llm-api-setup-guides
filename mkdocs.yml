@@ -1,5 +1,5 @@
 site_name: NexoToken AI API 中转与工具配置教程
-site_description: 208 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
+site_description: 211 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
 site_author: NexoToken
 site_url: https://docs.nexotoken.net/
 repo_name: 18534516725/llm-api-setup-guides
@@ -114,6 +114,7 @@ nav:
       - 工具兼容性总表: basics/compatibility-matrix.md
       - 兼容 API 上线验收: basics/compatible-api-evaluation.md
       - Token 与 Agent 成本: basics/token-context-agent-cost.md
+      - "缓存命中率从 90% 提到 95%，Agent 成本能减半吗？": basics/cache-hit-task-cost.md
       - 流式、工具与长上下文测试: basics/streaming-tools-context-testing.md
       - MCP 入门与安全配置: basics/mcp-basics-security.md
       - MCP 2026-07-28 新规范: basics/mcp-2026-07-28.md
@@ -148,6 +149,7 @@ nav:
       - Claude Code 权限与工具: coding-tools/claude-code-permissions.md
       - Claude Code 进阶: coding-tools/claude-code-advanced.md
       - Codex CLI: coding-tools/codex-cli.md
+      - "Codex CLI 的 --effort 怎么用？分别检查 exec 和 review": coding-tools/codex-cli-effort.md
       - Codex reasoning effort: coding-tools/codex-reasoning-effort.md
       - Windows 配置 Codex CLI: coding-tools/codex-windows-setup.md
       - Qwen Code: coding-tools/qwen-code.md
@@ -189,6 +191,7 @@ nav:
       - LM Studio: local-models/lm-studio.md
       - llama.cpp / llama-server: local-models/llama-cpp-server.md
       - LocalAI: local-models/localai.md
+      - "TinyASR 中文语音包下载后校验失败？先分清运行包和训练权重": local-models/tinyasr-zh-runtime.md
       - vLLM: local-models/vllm.md
       - "GLM-5.4 转换后只剩一个 EOS ID？用 Python 核对三处停止标记": local-models/glm54-eos-token-audit.md
       - "NVIDIA Nemotron Labs Cascade 3 30B A3B 关闭思考仍出现 think 标签：只核验模板末尾": local-models/nemotron-cascade-thinking.md

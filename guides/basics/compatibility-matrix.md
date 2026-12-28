@@ -1,6 +1,6 @@
 # 主流 AI 工具自定义 API 兼容性总表
 
-> 目录更新：2026-12-27 · 覆盖 111 款工具、协议、平台与开发框架（含 1 项停运历史资料）
+> 目录更新：2026-12-28 · 覆盖 112 款工具、协议、平台与开发框架（含 1 项停运历史资料）
 
 > [!NOTE]
 > 本文适用于任何符合对应协议的 API。还没有测试 Key 时，可查看 [教程配套 API](https://www.nexotoken.net/?ref=github)。
@@ -10,6 +10,12 @@
 这张表回答三个问题：**该选哪个工具、它需要什么协议、接入后哪些能力还要单独验证。**“支持自定义 API”只代表存在配置入口，不代表聊天、图片、工具调用、知识库和 Agent 全部兼容。
 
 ## 1. 一眼选工具
+
+### 2026 年 12 月 28 日更新
+
+- [TinyASR 中文语音包下载后校验失败？先分清运行包和训练权重](../local-models/tinyasr-zh-runtime.md)
+- [Codex CLI 的 --effort 怎么用？分别检查 exec 和 review](../coding-tools/codex-cli-effort.md)
+- [缓存命中率从 90% 提到 95%，Agent 成本能减半吗？](../basics/cache-hit-task-cost.md)
 
 ### 2026 年 12 月 27 日更新
 
@@ -196,6 +202,7 @@ MCP 扩展不重复计作一个新工具。具体能力、成熟度与验证边�
 
 | 工具 | 管理方式 | 兼容入口 | 关键提醒 |
 |---|---|---|---|
+| [TinyASR](../local-models/tinyasr-zh-runtime.md) | 本地语音识别 | 量化运行包与原生库 | 运行包和训练权重分开校验，不代表支持自定义 HTTP API |
 | Ollama | CLI / 桌面服务 | 原生 API、OpenAI / Anthropic 兼容接口 | 默认无传统 API Key 鉴权；上下文和速度受硬件影响 |
 | LM Studio | 图形界面 / `lms` CLI | 原生 REST、OpenAI / Anthropic 兼容接口 | 默认无认证；局域网开放时启用 API Token |
 | vLLM | CLI / GPU 推理服务 | OpenAI-compatible Chat、Responses、Embedding | API Key 主要保护 `/v1`，生产仍需网络隔离与反向代理 |
