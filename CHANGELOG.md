@@ -2,6 +2,14 @@
 
 本项目使用日期记录文档批次。产品界面和 API 能力变化很快，具体教程中的“最后核验”日期比本页更重要。
 
+## 2026-12-29
+
+新增 3 篇教程，现有 214 篇中文分类文档。
+
+- [LangChain 消息还原后 usage_metadata 变成 None？对照 1.9.7 和 1.9.8](./guides/developer-integration/langchain-message-usage.md)
+- [Dory2.0 从四轮改成一轮，为什么要一起检查 draft_loops？](./guides/local-models/dory2-loop-draft.md)
+- [Codex 长对话压缩时报 404，怎样区分路径错误和历史项缺失？](./guides/coding-tools/codex-compaction-404.md)
+
 ## 2026-12-28
 
 - 首页增加按选型问题直达的入口。补充 Codex 协议验证、Claude Code 缓存分项、预算算例和流式完成率口径。算例均为假设数据。

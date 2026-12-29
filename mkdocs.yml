@@ -1,5 +1,5 @@
 site_name: NexoToken AI API 中转与工具配置教程
-site_description: 211 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
+site_description: 214 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
 site_author: NexoToken
 site_url: https://docs.nexotoken.net/
 repo_name: 18534516725/llm-api-setup-guides
@@ -149,6 +149,7 @@ nav:
       - Claude Code 权限与工具: coding-tools/claude-code-permissions.md
       - Claude Code 进阶: coding-tools/claude-code-advanced.md
       - Codex CLI: coding-tools/codex-cli.md
+      - "Codex 长对话压缩时报 404，怎样区分路径错误和历史项缺失？": coding-tools/codex-compaction-404.md
       - "Codex CLI 的 --effort 怎么用？分别检查 exec 和 review": coding-tools/codex-cli-effort.md
       - Codex reasoning effort: coding-tools/codex-reasoning-effort.md
       - Windows 配置 Codex CLI: coding-tools/codex-windows-setup.md
@@ -193,6 +194,7 @@ nav:
       - LocalAI: local-models/localai.md
       - "TinyASR 中文语音包下载后校验失败？先分清运行包和训练权重": local-models/tinyasr-zh-runtime.md
       - vLLM: local-models/vllm.md
+      - "Dory2.0 从四轮改成一轮，为什么要一起检查 draft_loops？": local-models/dory2-loop-draft.md
       - "GLM-5.4 转换后只剩一个 EOS ID？用 Python 核对三处停止标记": local-models/glm54-eos-token-audit.md
       - "NVIDIA Nemotron Labs Cascade 3 30B A3B 关闭思考仍出现 think 标签：只核验模板末尾": local-models/nemotron-cascade-thinking.md
       - SGLang: local-models/sglang.md
@@ -237,6 +239,7 @@ nav:
       - Vercel AI SDK 自定义 Base URL: developer-integration/vercel-ai-sdk-base-url.md
       - OpenAI Agents SDK: developer-integration/openai-agents-sdk.md
       - LangChain: developer-integration/langchain.md
+      - "LangChain 消息还原后 usage_metadata 变成 None？对照 1.9.7 和 1.9.8": developer-integration/langchain-message-usage.md
       - LlamaIndex: developer-integration/llamaindex.md
       - Vercel AI SDK: developer-integration/vercel-ai-sdk.md
       - Spring AI: developer-integration/spring-ai.md

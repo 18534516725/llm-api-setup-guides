@@ -1,6 +1,6 @@
 # 主流 AI 工具自定义 API 兼容性总表
 
-> 目录更新：2026-12-28 · 覆盖 112 款工具、协议、平台与开发框架（含 1 项停运历史资料）
+> 目录更新：2026-12-29 · 覆盖 112 款工具、协议、平台与开发框架（含 1 项停运历史资料）
 
 > [!NOTE]
 > 本文适用于任何符合对应协议的 API。还没有测试 Key 时，可查看 [教程配套 API](https://www.nexotoken.net/?ref=github)。
@@ -10,6 +10,12 @@
 这张表回答三个问题：**该选哪个工具、它需要什么协议、接入后哪些能力还要单独验证。**“支持自定义 API”只代表存在配置入口，不代表聊天、图片、工具调用、知识库和 Agent 全部兼容。
 
 ## 1. 一眼选工具
+
+### 2026 年 12 月 29 日更新
+
+- [LangChain 消息还原后 usage_metadata 变成 None？对照 1.9.7 和 1.9.8](../developer-integration/langchain-message-usage.md)
+- [Dory2.0 从四轮改成一轮，为什么要一起检查 draft_loops？](../local-models/dory2-loop-draft.md)
+- [Codex 长对话压缩时报 404，怎样区分路径错误和历史项缺失？](../coding-tools/codex-compaction-404.md)
 
 ### 2026 年 12 月 28 日更新
 
