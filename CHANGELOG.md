@@ -2,6 +2,14 @@
 
 本项目使用日期记录文档批次。产品界面和 API 能力变化很快，具体教程中的“最后核验”日期比本页更重要。
 
+## 2026-12-30
+
+新增 3 篇教程，现有 217 篇中文分类文档。
+
+- [LiteLLM 流式工具名只剩后半截？按两层 index 还原调用](./guides/self-hosted/litellm-stream-tool-name.md)
+- [MAGI-2 模型下载完整了吗？用索引检查 41 个权重分片](./guides/local-models/magi2-shard-index.md)
+- [OpenClaw 缓存写入量一样，为什么费用估算会差一倍？](./guides/self-hosted/openclaw-cache-write-ttl.md)
+
 ## 2026-12-29
 
 新增 3 篇教程，现有 214 篇中文分类文档。
