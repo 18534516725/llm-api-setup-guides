@@ -76,9 +76,14 @@ def description(html, title):
 
 
 def on_page_content(html, page, **kwargs):
-    # MkDocs otherwise stamps every sitemap item with today's build date.
     uri = page.file.src_uri
-    page.update_date = _dates.get(uri)
+    # MkDocs 1.6 uses the greatest update_date to timestamp sitemap.xml.gz.
+    # It must stay an ISO date even for a shallow checkout or an untracked draft.
+    # Only a known Git date may be used as a public modification date.
+    modified = _dates.get(uri)
+    page.meta["git_modified"] = modified
+    if modified:
+        page.update_date = modified
     if not page.meta.get("description"):
         page.meta["description"] = description(html, page.title)
     if "/" in uri and uri.endswith(".md"):
@@ -93,8 +98,8 @@ def on_page_content(html, page, **kwargs):
             "publisher": {"@type": "Organization", "name": "NexoToken",
                           "url": "https://www.nexotoken.net/"},
         }
-        if page.update_date:
-            article["dateModified"] = page.update_date
+        if modified:
+            article["dateModified"] = modified
         page.meta["tech_article"] = article
     # Material renders the description directly inside a quoted HTML attribute.
     # Escape only after constructing JSON-LD, which needs the original text.

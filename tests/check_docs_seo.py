@@ -1,9 +1,10 @@
 """Run after the strict build, using only the Python standard library."""
+import argparse
+import gzip
 from html.parser import HTMLParser
 from pathlib import Path
 import json
 import re
-import sys
 from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree
 
@@ -45,8 +46,10 @@ class Metadata(HTMLParser):
             self.script = None
 
 
-def verify(root):
-    tree = ElementTree.parse(root / "sitemap.xml")
+def verify(root, history=None):
+    xml = (root / "sitemap.xml").read_bytes()
+    assert gzip.decompress((root / "sitemap.xml.gz").read_bytes()) == xml
+    tree = ElementTree.fromstring(xml)
     seen = set()
     descriptions = set()
     articles = 0
@@ -64,6 +67,10 @@ def verify(root):
         assert description and description not in descriptions, url
         assert page.social == {"og:description": description, "twitter:description": description}, url
         descriptions.add(description)
+        if history == "full":
+            assert modified, f"Missing Git modification date for {url}"
+        if history == "shallow":
+            assert modified is None, f"Unverified modification date for {url}"
         if modified:
             assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", modified), url
         # README.md inside a guide directory renders at the directory root.
@@ -77,9 +84,13 @@ def verify(root):
             articles += 1
     assert len(seen) == len(list(root.rglob("index.html"))), "Missing sitemap entry"
     assert articles == len(list(Path("guides").glob("*/*.md"))), "Missing article metadata"
-    assert not (root / "overrides/main.html").exists(), "Do not serve template files"
+    assert not (root / "overrides").exists(), "Do not serve template files"
     print(f"Verified {len(seen)} canonical pages and {articles} articles")
 
 
 if __name__ == "__main__":
-    verify(Path(sys.argv[1]))
+    parser = argparse.ArgumentParser()
+    parser.add_argument("root", type=Path)
+    parser.add_argument("--history", choices=("full", "shallow"))
+    args = parser.parse_args()
+    verify(args.root, args.history)

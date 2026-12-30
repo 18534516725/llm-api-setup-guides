@@ -18,6 +18,8 @@ jobs:
     steps:
       - name: 检出仓库
         uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
 
       - name: 配置 Python
         uses: actions/setup-python@v7
@@ -37,3 +39,6 @@ jobs:
 
       - name: 严格构建文档站
         run: mkdocs build --strict
+
+      - name: 检查浅克隆构建不会伪造文章更新日期
+        run: python -B tests/check_docs_seo.py site --history shallow

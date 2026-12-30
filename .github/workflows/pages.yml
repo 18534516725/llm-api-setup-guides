@@ -56,7 +56,7 @@ jobs:
         run: mkdocs build --strict
 
       - name: 检查站点地图、页面摘要与文章结构化数据
-        run: python -B tests/check_docs_seo.py site
+        run: python -B tests/check_docs_seo.py site --history full
 
       - name: 上传 Pages 构建产物
         uses: actions/upload-pages-artifact@v5

@@ -29,8 +29,8 @@
 
 {% block content %}
   {{ super() }}
-  {% if page and page.meta.tech_article and page.update_date %}
-    <p><small>正文文件最近更新于 <time datetime="{{ page.update_date }}">{{ page.update_date }}</time>。各项测试的版本和验证时间以文中记录为准。</small></p>
+  {% if page and page.meta.tech_article and page.meta.git_modified %}
+    <p><small>正文文件最近更新于 <time datetime="{{ page.meta.git_modified }}">{{ page.meta.git_modified }}</time>。各项测试的版本和验证时间以文中记录为准。</small></p>
   {% endif %}
   {% if page and page.file.src_uri.endswith('.md') and not page.is_homepage %}
     <nav class="admonition note" aria-label="NexoToken 模型与费用">
