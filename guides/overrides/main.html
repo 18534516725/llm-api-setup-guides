@@ -12,20 +12,26 @@
 
 {% block extrahead %}
   {{ super() }}
-  <meta property="og:type" content="website">
+  {% if page and page.meta.tech_article %}
+    <script type="application/ld+json">{{ page.meta.tech_article | tojson }}</script>
+  {% endif %}
+  <meta property="og:type" content="{% if page and page.meta.tech_article %}article{% else %}website{% endif %}">
   <meta property="og:site_name" content="{{ config.site_name }}">
-  <meta property="og:title" content="{% if page %}{{ page.title }} · {% endif %}{{ config.site_name }}">
+  <meta property="og:title" content="{% if page %}{{ page.title | e }} · {% endif %}{{ config.site_name }}">
   <meta property="og:description" content="{% if page and page.meta.description %}{{ page.meta.description }}{% else %}{{ config.site_description }}{% endif %}">
   <meta property="og:url" content="{% if page %}{{ page.canonical_url }}{% else %}{{ config.site_url }}{% endif %}">
   <meta property="og:image" content="{{ config.site_url }}assets/images/social-preview.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{% if page %}{{ page.title }} · {% endif %}{{ config.site_name }}">
+  <meta name="twitter:title" content="{% if page %}{{ page.title | e }} · {% endif %}{{ config.site_name }}">
   <meta name="twitter:description" content="{% if page and page.meta.description %}{{ page.meta.description }}{% else %}{{ config.site_description }}{% endif %}">
   <meta name="twitter:image" content="{{ config.site_url }}assets/images/social-preview.png">
 {% endblock %}
 
 {% block content %}
   {{ super() }}
+  {% if page and page.meta.tech_article and page.update_date %}
+    <p><small>正文文件最近更新于 <time datetime="{{ page.update_date }}">{{ page.update_date }}</time>。各项测试的版本和验证时间以文中记录为准。</small></p>
+  {% endif %}
   {% if page and page.file.src_uri.endswith('.md') and not page.is_homepage %}
     <nav class="admonition note" aria-label="NexoToken 模型与费用">
       <p class="admonition-title">接入前核对模型与费用</p>

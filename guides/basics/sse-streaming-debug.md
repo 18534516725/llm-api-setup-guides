@@ -8,6 +8,18 @@ last_verified: 2026-09-21
 
 **直接结论：先确认服务端确实返回 `text/event-stream`，再区分“没有事件”“代理缓冲”和“客户端解析失败”。**
 
+## NexoToken 的流式请求有 HTTP 200，为什么还要看最后一个事件？
+
+HTTP 200 只能确认收到了响应头。诊断时把开始时间、首个文本片段、最后事件和结束原因放在同一行，保留脱敏请求编号，省去再次生成的成本。
+
+| 请求 | 正常结束时要找的信号 | 还要排除 |
+| --- | --- | --- |
+| `/v1/responses` | `response.completed` | `response.failed`、`response.incomplete` 或中途断开 |
+| `/v1/messages` | `message_stop` | 流中 `error`、`stop_reason` 表示达到上限或等待工具 |
+| Gemini `:streamGenerateContent?alt=sse` | 最后一个候选的 `finishReason` | 安全拦截、达到上限、未收到预期文本 |
+
+从[协议核验记录](https://www.nexotoken.net/official/benchmarks/compatibility?ref=github-guide)选与客户端一致的接口。若直连有完整结束事件、经过自有代理才固定时间中断，再逐项核对代理缓冲和读取超时。单次异常无法定位责任环节。
+
 ## 最小检查
 
 ```bash

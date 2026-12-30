@@ -1,3 +1,7 @@
+---
+description: "OpenClaw 接入 NexoToken 的 Responses 示例，核对 providers、SecretRef、模型引用、网关认证及一次工具任务的费用。"
+---
+
 # OpenClaw 自托管助手与自定义模型 Provider 配置教程
 
 > 最后核验：2026-07-24
@@ -10,6 +14,34 @@
 
 > [!WARNING]
 > OpenClaw 可以连接聊天渠道、执行命令、操作浏览器和调用外部工具。不要直接在生产账号、重要服务器或包含敏感文件的主目录中试跑。
+
+## OpenClaw 用 NexoToken，模型名该填哪一个？
+
+使用 Responses 时，配置里的模型 `id` 是 `gpt-6.3-astra`，在 OpenClaw 中选择模型时则要带上提供方，写成 `nexotoken/gpt-6.3-astra`。先用自己的 Key [查可用模型](../basics/api-basics.md)，确认有该模型和协议权限。如果换了 ID，两处要一起改。
+
+以下是配置片段。已有 `models.providers` 时只合并 `nexotoken` 这一项，保留其他服务的配置。让运行 Gateway 的进程能读取 `NEXO_API_KEY`，不要把密钥填进 JSON。
+
+```json
+{
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "nexotoken": {
+        "baseUrl": "https://www.nexotoken.net/v1",
+        "apiKey": { "source": "env", "provider": "default", "id": "NEXO_API_KEY" },
+        "api": "openai-responses",
+        "models": [{ "id": "gpt-6.3-astra", "name": "GPT 6.3 Astra" }]
+      }
+    }
+  }
+}
+```
+
+1. 执行 `openclaw config validate`。验证通过后，按现有部署方式重新加载配置。
+2. 用 `openclaw models status` 检查引用和凭据状态，选择上面的模型，先发一条不需要工具的短消息。配置校验通过只能说明格式正确。
+3. 收到回复后，再试一次只读工具。将两次任务各自的请求次数、缓存读写和实扣费用分开记录，按[每次成功任务的费用](https://www.nexotoken.net/official/guides/openclaw-api?ref=github-guide)比较。
+
+如果交互式终端能用而网关返回 401，先检查服务进程加载的变量。后文里的 `example` 演示另一种适配器，不能把 `openai-completions` 原样套到这份 Responses 配置中。
 
 ## 1. OpenClaw 能做什么
 

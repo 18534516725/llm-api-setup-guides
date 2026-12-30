@@ -1,3 +1,7 @@
+---
+description: "Gemini CLI 怎样设置 GOOGLE_GEMINI_BASE_URL？用 NexoToken 的模型列表和 generateContent 请求检查 Gemini 原生认证、路径与流式输出。"
+---
+
 # Gemini CLI 自定义 API 地址与代理配置教程
 
 > 最后核验：2026-07-15
@@ -8,6 +12,25 @@
 
 > [!NOTE]
 > 本文适用于任何符合对应协议的 API。还没有测试 Key 时，可查看 [教程配套 API](https://www.nexotoken.net/?ref=github)。
+
+## Gemini CLI 连接 NexoToken 前如何验证原生接口？
+
+在 API Key 认证模式下，把 `GOOGLE_GEMINI_BASE_URL` 设为 `https://www.nexotoken.net`，让 CLI 读取 `GEMINI_API_KEY`。下面两条 curl 使用保存在 `NEXO_API_KEY` 中的同一凭据，按顺序分开运行。
+
+先看列表中的 `models[].name`。选一个有生成权限的名称，去掉开头的 `models/` 后放入 `GEMINI_MODEL_ID`，再运行第二条。生成请求可能计费。
+
+```bash
+curl --fail-with-body -sS https://www.nexotoken.net/v1beta/models \
+  -H "x-goog-api-key: ${NEXO_API_KEY:?}"
+
+curl --fail-with-body -sS \
+  "https://www.nexotoken.net/v1beta/models/${GEMINI_MODEL_ID:?}:generateContent" \
+  -H "x-goog-api-key: ${NEXO_API_KEY:?}" \
+  -H 'Content-Type: application/json' \
+  -d '{"contents":[{"role":"user","parts":[{"text":"Reply OK"}]}]}'
+```
+
+检查 `candidates[].content.parts` 是否有预期文本，并核对 `finishReason`。需要流式输出时，改测 `:streamGenerateContent?alt=sse`，保留原生请求体。若列表可读而生成失败，按[原生接口核验步骤](https://www.nexotoken.net/official/guides/gemini-api?ref=github-guide)检查模型和方法。
 
 ## 1. 最重要的协议区别
 

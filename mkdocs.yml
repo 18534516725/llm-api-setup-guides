@@ -9,6 +9,7 @@ docs_dir: guides
 site_dir: site
 exclude_docs: |
   404.md
+  overrides/**
   教程模板.md
 copyright: Copyright &copy; 2026 NexoToken · 教程采用 MIT License
 
@@ -48,6 +49,9 @@ theme:
       toggle:
         icon: material/weather-sunny
         name: 切换到浅色模式
+
+hooks:
+  - hooks/seo.py
 
 plugins:
   - search:

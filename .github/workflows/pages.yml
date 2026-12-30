@@ -7,6 +7,8 @@ on:
     branches: [main]
     paths:
       - guides/**
+      - hooks/**
+      - tests/check_docs_seo.py
       - mkdocs.yml
       - requirements-docs.txt
       - .github/workflows/pages.yml
@@ -30,6 +32,8 @@ jobs:
     steps:
       - name: 检出仓库
         uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
       - name: 配置 Python
         uses: actions/setup-python@v7
@@ -50,6 +54,9 @@ jobs:
 
       - name: 严格构建文档站
         run: mkdocs build --strict
+
+      - name: 检查站点地图、页面摘要与文章结构化数据
+        run: python -B tests/check_docs_seo.py site
 
       - name: 上传 Pages 构建产物
         uses: actions/upload-pages-artifact@v5

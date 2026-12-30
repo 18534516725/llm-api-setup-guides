@@ -8,6 +8,15 @@ last_verified: 2026-09-21
 
 **直接结论：普通聊天成功不代表 Tool Calling 兼容。至少要验证工具声明、参数 JSON、工具结果和多轮结束状态。**
 
+## 怎样在 NexoToken 验证一次完整的工具往返？
+
+使用只返回固定字符串的本地测试函数，例如 `test_zone()` 返回 `Asia/Shanghai`。选择支持工具的模型，明确要求调用这个函数，不要接入支付或发送消息等有副作用的操作。
+
+- Responses 返回 `function_call` 时，取它的 `call_id`。下一轮将 `function_call_output` 与该 `call_id` 配对，并保留前一轮所需上下文。
+- Messages 返回 `tool_use` 时，取其 `id`。下一条用户消息用 `tool_result.tool_use_id` 对应它，保留上一条助手消息。
+
+两种格式都要等参数接收完整后再解析。记录函数实际执行次数、模型是否使用了返回值和最终文本。若只看到工具名，继续查[流式分片与上下文检查](streaming-tools-context-testing.md)。
+
 ## 四步测试
 
 1. 注册一个只读工具，参数只包含一个必填字符串。

@@ -8,6 +8,20 @@ last_verified: 2026-09-21
 
 **直接结论：Claude Code 能否连接，关键不只是 Base URL，还包括 Messages 请求体、认证头、模型 ID 和流式事件是否一致。**
 
+## NexoToken 的 Messages 请求如何分步验收？
+
+先选有 Messages 权限的模型。在自己的客户端中把下面的 `MODEL_ID` 换成实际 ID，按 [Claude Code 配置示例](../coding-tools/claude-code.md) 选择一种认证方式，向 `https://www.nexotoken.net/v1/messages` 发起一次可能计费的 POST。按接口要求提供 `anthropic-version: 2023-06-01` 和 JSON 内容类型。
+
+```json
+{
+  "model": "MODEL_ID",
+  "max_tokens": 32,
+  "messages": [{"role": "user", "content": "Reply OK"}]
+}
+```
+
+先看 `content` 中的文本块和 `stop_reason`。若是 `max_tokens`，说明本次触及输出限制。之后单独打开流式输出，检查 `message_stop`，再测[工具结果回传](tool-calling-compatibility.md)。这三个检查项分别记录。
+
 ## 必须核对的字段
 
 | 项目 | 要核对什么 |

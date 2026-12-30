@@ -23,6 +23,23 @@ last_verified: 2026-09-21
 
 **直接回答：Claude Code API Key 配置需要**设置认证环境变量和 `ANTHROPIC_BASE_URL`，重新打开终端后用 `/status` 与最小代码任务验证。连接失败时先分清 DNS、TLS、代理、认证和 Messages 协议问题。选择服务前可先读 [API 中转站选择与使用指南](../basics/api-relay-guide.md)。
 
+## Claude Code 连到 NexoToken 后怎样确认认证生效？
+
+在 macOS、Linux 或 WSL 中，先安全设置 `NEXO_API_KEY`，再把有 Messages 权限的模型 ID 放进 `CLAUDE_MODEL_ID`。下面的括号把环境变量变更限制在子进程内。这一步会发起实际调用，可能计费。
+
+```bash
+(
+  unset ANTHROPIC_API_KEY
+  export ANTHROPIC_BASE_URL="https://www.nexotoken.net"
+  export ANTHROPIC_AUTH_TOKEN="${NEXO_API_KEY:?}"
+  claude --model "${CLAUDE_MODEL_ID:?}" -p "Reply OK"
+)
+```
+
+此处 `ANTHROPIC_BASE_URL` 是站点根地址，最终检查 `/v1/messages`。示例采用 Bearer 认证，子进程内清除另一种 Key 变量可避免同时发送两套凭据。若客户端配置文件另有认证设置，也要检查其优先级。
+
+短回复成功后，对照调用时间、模型和用量记录，确认走的是预期账户。需要验证缓存时，再检查[缓存读写与普通输入的账单口径](https://www.nexotoken.net/official/guides/claude-code-cache-cost?ref=github-guide)。
+
 ## 1. 先弄清楚：Claude Code 不是聊天客户端
 
 Claude Code 是在终端中运行的编程代理。它可以读取和修改项目文件、运行命令、执行测试，因此比普通聊天窗口拥有更高权限。

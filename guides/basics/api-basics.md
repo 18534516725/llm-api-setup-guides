@@ -15,6 +15,17 @@ last_verified: 2026-09-21
 
 **直接回答：API Base URL 是什么？** 它是客户端发起请求时使用的服务根地址；是否包含 `/v1` 必须以目标服务和客户端的拼接规则为准。OpenAI-compatible API 只表示接口格式兼容，不代表 Responses、工具调用、图片或 Embedding 等能力全部可用。若你还在比较不同接入方式，先读 [API 中转站选择与使用指南](./api-relay-guide.md)。
 
+## 怎样用 NexoToken 的模型列表核对 Base URL 和权限？
+
+先把 Key 安全地放入本机 `NEXO_API_KEY` 环境变量。下面这一步只读取模型列表，不发送生成任务。
+
+```bash
+curl --fail-with-body -sS https://www.nexotoken.net/v1/models \
+  -H "Authorization: Bearer ${NEXO_API_KEY:?}"
+```
+
+从 `data[].id` 复制模型 ID，保留大小写。再到[公开模型目录](https://www.nexotoken.net/official/models?ref=github-guide)核对协议。列表里能找到模型仍需验证实际调用，例如 [Codex CLI](../coding-tools/codex-cli.md) 需要 `/v1/responses`。若是 [Gemini 原生接入](../coding-tools/gemini-cli.md)，从 `/v1beta/models` 开始查。
+
 ## 1. 一次请求经过了什么
 
 ```text

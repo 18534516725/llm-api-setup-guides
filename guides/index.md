@@ -26,6 +26,19 @@ description: 用 217 篇中文教程核对 API 价格、缓存账单与流式稳
 
 </div>
 
+## 用 NexoToken 接入常用客户端
+
+先确认 Key 有目标模型的权限，再按客户端核对地址。点击工具名可查看完整配置和检查步骤。
+
+| 客户端 | 需要填写的地址 | 首次验证 |
+| --- | --- | --- |
+| [Codex CLI](coding-tools/codex-cli.md) | `https://www.nexotoken.net/v1` | 只追加 `/responses` 的版本应请求 `/v1/responses` |
+| [Claude Code](coding-tools/claude-code.md) | `https://www.nexotoken.net` | 检查 `/v1/messages`、认证和停止原因 |
+| [OpenClaw](self-hosted/openclaw.md) | Responses 适配器使用 `https://www.nexotoken.net/v1` | 核对 Gateway 读取的凭据和带提供方的模型名 |
+| [Gemini CLI](coding-tools/gemini-cli.md) | `https://www.nexotoken.net` | 列出原生模型，再验证 `generateContent` |
+
+如果已经收到响应但任务没完成，按[流式事件](basics/sse-streaming-debug.md)、[工具回传](basics/tool-calling-compatibility.md)和[模型权限](basics/openai-model-id-404.md)逐项定位。
+
 ## 选 API 平台时，先验证这几件事
 
 | 你要解决的问题 | 怎样验证 |

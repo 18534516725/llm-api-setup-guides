@@ -8,6 +8,16 @@ last_verified: 2026-09-21
 
 **直接结论：先确认客户端字段需要“服务根地址”还是“完整接口地址”，再只保留一次版本前缀。** `https://api.example.com/v1`、`https://api.example.com` 和 `https://api.example.com/v1/chat/completions` 不是同一个字段的通用答案。
 
+## NexoToken 的根地址、API 前缀和完整路径分别填在哪里？
+
+| 在哪里填 | 示例值 | 客户端随后请求的路径 |
+| --- | --- | --- |
+| [Codex CLI](../coding-tools/codex-cli.md) 的 `base_url`，限下述版本 | `https://www.nexotoken.net/v1` | `/v1/responses` |
+| [Claude Code](../coding-tools/claude-code.md) 的 `ANTHROPIC_BASE_URL` | `https://www.nexotoken.net` | `/v1/messages` |
+| 直接用 curl 测 Responses | `https://www.nexotoken.net/v1/responses` | 调用方已给出完整路径 |
+
+Codex 这一行取自 CLI `0.179.0-alpha.5.1`、`wire_api = "responses"` 的回环记录。该版本只追加 `/responses`。若你看到 `/v1/responses/responses`，先检查配置里是否已经包含操作名。使用其他客户端时先查它最终发出的路径。
+
 ## 三个地址层级
 
 | 层级 | 示例 | 常见用途 |

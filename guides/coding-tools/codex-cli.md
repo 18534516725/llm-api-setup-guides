@@ -27,6 +27,32 @@ last_verified: 2026-09-21
 
 **直接回答：Codex API Key 配置的关键是**把密钥放入环境变量，在 `config.toml` 中声明模型提供方、Base URL 与 Responses 协议，然后用 `/status` 和最小任务核对实际生效配置。还没确定服务是否适配时，先看 [API 中转站选择与使用指南](../basics/api-relay-guide.md)。
 
+## NexoToken 的 Codex Base URL 要保留 /v1 吗？
+
+目标是 `https://www.nexotoken.net/v1/responses` 时，在下面这份 Codex CLI 配置中保留 `/v1`。客户端负责追加 `/responses`。先确认你的 Key 可用示例模型，再将密钥放入本地环境变量 `NEXO_API_KEY`。已有同名配置时逐项核对，避免重复定义同一个 TOML 表。
+
+```toml
+model_provider = "nexotoken"
+model = "gpt-6.3-astra"
+
+[model_providers.nexotoken]
+name = "NexoToken"
+base_url = "https://www.nexotoken.net/v1"
+env_key = "NEXO_API_KEY"
+wire_api = "responses"
+```
+
+2026-12-21 用 CLI `0.179.0-alpha.5.1`、`wire_api = "responses"` 做了四次本机回环测试。记录的是请求路径，没有向远端模型发请求。
+
+| Base URL 中的路径 | 本机接收到的路径 |
+| --- | --- |
+| 无 | `/responses` |
+| `/v1` | `/v1/responses` |
+| `/v1/responses` | `/v1/responses/responses` |
+| `/v1/chat/completions` | `/v1/chat/completions/responses` |
+
+桌面版、其他版本和额外反向代理的行为需单独核实。路径正确后再验证[流式结束事件](../basics/sse-streaming-debug.md)。
+
 ## 1. Codex CLI 是什么
 
 Codex CLI 是在终端中工作的编程代理，可以检查代码、修改文件、运行命令、执行测试和做代码审查。

@@ -8,6 +8,12 @@ last_verified: 2026-09-21
 
 **直接结论：404 model not found 通常不是 Key 错，而是模型 ID 不存在、没有权限或请求发到了错误端点。**
 
+## NexoToken 返回 404，先核对路径还是模型 ID？
+
+先从本地记录核对路径。`/v1/responses/responses` 这类重复路径要先修正。路径正确后，用同一把 Key [读取模型列表](api-basics.md)，逐字比较 `data[].id` 与实际请求体里的 `model`。
+
+例如 OpenClaw 选择模型时使用 `nexotoken/gpt-6.3-astra`，这里的 `nexotoken/` 是客户端提供方引用。直接调 OpenAI 兼容接口时，以列表返回的 ID 为准。若列表里没有目标模型，先核对授权，再查[模型目录](https://www.nexotoken.net/official/models?ref=github-guide)的协议说明。
+
 ## 先区分两类 404
 
 - 路径 404：请求 URL 不存在，例如把 Chat 请求发到错误版本路径。

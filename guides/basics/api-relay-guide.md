@@ -10,6 +10,19 @@ last_verified: 2026-12-28
 
 本文不提供未经持续核验的排行榜。价格和模型状态变化很快，选择前应查看服务当前公开页面，并用小额真实任务验证。
 
+## 以 NexoToken 为例，怎样判断一个 API 中转站能不能接入？
+
+先看你每天要完成的任务。用 Codex 写代码，要验收 Responses 返回完整结果。用 Claude Code 改项目，还要验证 Messages 的工具回传。用 OpenClaw 跑多轮任务，要把每轮调用的费用加起来。
+
+| 客户端 | 核验的最终路径 | 成功后还要查什么 |
+| --- | --- | --- |
+| [Codex CLI](../coding-tools/codex-cli.md) | `/v1/responses` | 响应是否完整、工具参数能否解析 |
+| [Claude Code](../coding-tools/claude-code.md) | `/v1/messages` | 工具结果是否被下一轮接收、缓存如何计费 |
+| [Gemini CLI](../coding-tools/gemini-cli.md) | `/v1beta/models/{id}:generateContent` | 候选文本和停止原因 |
+| [OpenClaw](../self-hosted/openclaw.md) | 取决于所选适配器，Responses 用 `/v1/responses` | 同一任务的请求数及总费用 |
+
+[平台公开的接入说明](https://www.nexotoken.net/official/guides/ai-api-relay?ref=github-guide)可以帮助筛选。做横向比较时固定客户端版本、任务、模型和重试上限，另记不可用的功能和失败调用产生的费用。
+
 ## 怎样验证一个平台适合你的客户端？
 
 | 使用场景 | 先看哪份证据 | 可以据此判断什么 |

@@ -8,6 +8,12 @@ last_verified: 2026-09-21
 
 **直接结论：客户端声明支持哪种协议就使用哪种端点，不要因为都叫 OpenAI-compatible 就混用。** 普通聊天成功，不能证明工具调用、推理事件或 Responses 事件流也兼容。
 
+## 同一把 NexoToken Key，为什么聊天能用而 Codex 失败？
+
+`POST /v1/chat/completions` 接收 `messages`，通常从 `choices[0].message` 取文本。Codex 对应的 `POST /v1/responses` 使用 `input`，原始响应要从 `output` 中选择消息及文本块。把聊天接口的完整地址填进 Codex，客户端还可能再拼上一段路径。
+
+在 [NexoToken 的路径核验说明](https://www.nexotoken.net/official/guides/codex-api-base-url?ref=github-guide)核对最终 URL，再固定同一模型、同一短问题，分开记录两种协议的状态、文本和结束原因。只有模型明确支持两种协议时，结果才适合做同模型比较。实际生成可能计费。
+
 ## 核心差异
 
 | 项目 | Chat Completions | Responses |
