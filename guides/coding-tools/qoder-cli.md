@@ -1,3 +1,8 @@
+---
+title: "Qoder CLI 如何使用自己的 API Key？安装、BYOK 与 Base URL 限制"
+description: "通过 Qoder CLI 的 /model 和 Custom 向导检查自定义模型权限，区分个人版和服务账号，排查找不到模型、认证失败与 Credits 扣费。"
+---
+
 # Qoder CLI 安装、Custom Models 与使用边界
 
 > 最后核验：2026-07-24
@@ -7,6 +12,14 @@
 > 预计用时：10～20 分钟
 
 [← 返回教程目录](../教程总目录.md)
+
+## 有 API Key 和 Base URL，能直接用在 Qoder CLI 吗？
+
+先在 CLI 中输入 `/model`，检查 **Custom** 向导里是否列出了目标提供方和模型。个人版可使用自己的 Key。服务账号会停用 BYOK，改走组织授权的模型服务。找不到选项时先检查账号和版本，避免把 Key 写进 `settings.json`。
+
+以 NexoToken 为例，一套可用于 [Codex CLI](codex-cli.md) 的 Responses 配置，不能单凭接口协议就推断 Qoder CLI 可以导入。是否能选中该服务，要看当前 CLI 的向导。需要核对地址是否拼接正确，可查看 [Base URL 的三种写法](../basics/api-base-url-path-troubleshooting.md)。
+
+本节于 2026-12-30 核对 [Qoder CLI 的 BYOK 说明](https://docs.qoder.com/zh/cli/custom-models)，适用范围限命令行工具。
 
 ## 1. 先理解 Qoder CLI 的模型体系
 
@@ -127,7 +140,7 @@ qodercli --model auto
 6. 等待连接验证；
 7. 保存后选择该模型。
 
-官方当前列出的供应商包括 Alibaba Cloud Model Studio、DeepSeek、Z.ai、Kimi 和 MiniMax。实际列表可能通过产品更新发生变化，应以 `/model` 中的 Custom 页面为准。
+可选目录可能随账号和产品版本变化，核对时以当前 `/model` 的 Custom 页面为准。
 
 如果手里的服务只提供以下信息：
 
