@@ -2,14 +2,6 @@
 
 本项目使用日期记录文档批次。产品界面和 API 能力变化很快，具体教程中的“最后核验”日期比本页更重要。
 
-## 2026-12-31
-
-新增 3 篇教程，现有 220 篇中文分类文档。
-
-- [MiniCPM-o 5.5 实时音频一秒单元的字节数与帧数检查](./guides/local-models/minicpm-realtime-unit.md)
-- [OpenAI Python SDK 3.77.0 中 Models 页 next_page_info() 返回 None 的排查](./guides/basics/models-cursor-pagination.md)
-- [Codex 多图请求过大但上下文仍有余量的离线估算与排查](./guides/coding-tools/codex-image-payload-size.md)
-
 ## 2026-12-30
 
 新增 3 篇教程，现有 217 篇中文分类文档。

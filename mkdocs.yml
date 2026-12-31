@@ -1,5 +1,5 @@
 site_name: NexoToken AI API 中转与工具配置教程
-site_description: 220 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
+site_description: 217 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
 site_author: NexoToken
 site_url: https://docs.nexotoken.net/
 repo_name: 18534516725/llm-api-setup-guides
@@ -105,7 +105,6 @@ nav:
       - Responses 与 Chat Completions: basics/responses-vs-chat-completions.md
       - Anthropic Messages 兼容性: basics/anthropic-messages-compatibility.md
       - 模型 ID 与 404 排查: basics/openai-model-id-404.md
-      - "OpenAI Python SDK 3.77.0 中 Models 页 next_page_info() 返回 None 的排查": basics/models-cursor-pagination.md
       - AI API 预算估算: basics/api-budget-estimation.md
       - API Key 泄露处置: basics/api-key-leak-response.md
       - SSE 流式响应排查: basics/sse-streaming-debug.md
@@ -154,7 +153,6 @@ nav:
       - Claude Code 权限与工具: coding-tools/claude-code-permissions.md
       - Claude Code 进阶: coding-tools/claude-code-advanced.md
       - Codex CLI: coding-tools/codex-cli.md
-      - "Codex 多图请求过大但上下文仍有余量的离线估算与排查": coding-tools/codex-image-payload-size.md
       - "Codex 长对话压缩时报 404，怎样区分路径错误和历史项缺失？": coding-tools/codex-compaction-404.md
       - "Codex CLI 的 --effort 怎么用？分别检查 exec 和 review": coding-tools/codex-cli-effort.md
       - Codex reasoning effort: coding-tools/codex-reasoning-effort.md
@@ -193,7 +191,6 @@ nav:
       - "vLLM 首字延迟怎么查？复算 TTFT 的 P99，避免混用秒和毫秒": local-models/vllm-ttft-percentiles.md
       - "vLLM 结构化输出：choice 枚举约束与 JSON 校验的边界": local-models/vllm-structured-output.md
       - "ollama-离线视觉能力手动检查指南": local-models/ollama-vision-input.md
-      - "MiniCPM-o 5.5 实时音频一秒单元的字节数与帧数检查": local-models/minicpm-realtime-unit.md
       - "Apple Silicon 用 MLX LM 启动本地推理服务并验证接口": local-models/mlx-lm-local.md
       - Ollama: local-models/ollama.md
       - LM Studio: local-models/lm-studio.md
