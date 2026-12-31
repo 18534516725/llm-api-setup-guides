@@ -1,6 +1,6 @@
 ---
 title: AI API 接入与选型教程｜Codex、Claude Code 和 OpenClaw
-description: 用 217 篇中文教程核对 API 价格、缓存账单与流式稳定性。按工具查找 Codex 的 Base URL、Claude Code 认证和 OpenClaw 配置，排查 401、404 与 429。
+description: 用 204 篇中文教程核对 API 价格、缓存账单与流式稳定性。按工具查找 Codex 的 Base URL、Claude Code 认证和 OpenClaw 配置，排查 401、404 与 429。
 ---
 
 # 中文 AI API 接入教程
@@ -11,7 +11,7 @@ description: 用 217 篇中文教程核对 API 价格、缓存账单与流式稳
 
 ## 一把 Key，接入你真正使用的 AI 工具
 
-这里整理了 **217 篇中文实操文档**，覆盖 AI 编程工具、Agent 协议、本地模型、聊天客户端、开发框架、知识库、自动化平台、可观测性与自动化评测。每篇教程都从安装讲到首次请求，并把密钥安全、MCP 权限、401、404、429、协议不匹配和流式输出等高频问题讲清楚。
+这里整理了 **204 篇中文实操文档**，覆盖 AI 编程工具、Agent 协议、本地模型、聊天客户端、开发框架、知识库、自动化平台、可观测性与自动化评测。每篇教程都从安装讲到首次请求，并把密钥安全、MCP 权限、401、404、429、协议不匹配和流式输出等高频问题讲清楚。
 
 <div class="hero__actions">
   <a class="md-button md-button--primary" href="教程总目录/">浏览全部教程</a>
@@ -22,7 +22,7 @@ description: 用 217 篇中文教程核对 API 价格、缓存账单与流式稳
 
 <div class="trust-row" markdown>
 
-**217 篇中文文档** · **112 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
+**204 篇中文文档** · **112 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
 
 </div>
 
@@ -51,41 +51,13 @@ description: 用 217 篇中文教程核对 API 价格、缓存账单与流式稳
 
 第一次接触中转服务，可以从 [API 中转站选型与验证](basics/api-relay-guide.md) 开始。
 
-## 2026 年 12 月 30 日更新
+## 2026 年 12 月 31 日更新
 
-- [LiteLLM 流式工具名只剩后半截？按两层 index 还原调用](self-hosted/litellm-stream-tool-name.md)
-- [MAGI-2 模型下载完整了吗？用索引检查 41 个权重分片](local-models/magi2-shard-index.md)
-- [OpenClaw 缓存写入量一样，为什么费用估算会差一倍？](self-hosted/openclaw-cache-write-ttl.md)
-
-## 2026 年 12 月 29 日更新
-
-- [LangChain 消息还原后 usage_metadata 变成 None？对照 1.9.7 和 1.9.8](developer-integration/langchain-message-usage.md)
-- [Dory2.0 从四轮改成一轮，为什么要一起检查 draft_loops？](local-models/dory2-loop-draft.md)
-- [Codex 长对话压缩时报 404，怎样区分路径错误和历史项缺失？](coding-tools/codex-compaction-404.md)
-
-## 2026 年 12 月 28 日更新
-
-- [TinyASR 中文语音包下载后校验失败？先分清运行包和训练权重](local-models/tinyasr-zh-runtime.md)
-- [Codex CLI 的 --effort 怎么用？分别检查 exec 和 review](coding-tools/codex-cli-effort.md)
-- [缓存命中率从 90% 提到 95%，Agent 成本能减半吗？](basics/cache-hit-task-cost.md)
-
-## 2026 年 12 月 27 日更新
-
-- [Horizon 2.0 的 RSS 分错栏目，怎样设置 profile 和回退顺序？](automation-platforms/horizon-profile-routing.md)
-- [Hy4.1-flash 的 no_think 没生效？检查参数层级和工具重试分支](local-models/hy41-flash-no-think.md)
-- [vLLM 首字延迟怎么查？复算 TTFT 的 P99，避免混用秒和毫秒](local-models/vllm-ttft-percentiles.md)
-
-## 2026 年 12 月 26 日更新
-
-- [Open Code Review 的 max_retries 设为 1，为什么一次评审能发出四次请求？](coding-tools/open-code-review-max-retries.md)
-- [GLM-5.4 转换后只剩一个 EOS ID？用 Python 核对三处停止标记](local-models/glm54-eos-token-audit.md)
-- [Claude API 返回 HTTP 200 后仍报错，怎样判断流式响应是否完整？](basics/claude-api-error-stage.md)
-
-## 2026 年 12 月 25 日更新
-
-- [Codex CLI 0.180.0：TUI 实时追踪长时间运行的 MCP 工具调用](coding-tools/codex-mcp-task-progress.md)
-- [LiteLLM /v1/responses 多步函数工具 Invalid signature in thinking block（v1.115.1 含修复）](self-hosted/litellm-responses-thinking.md)
-- [NVIDIA Nemotron Labs Cascade 3 30B A3B 关闭思考仍出现 think 标签：只核验模板末尾](local-models/nemotron-cascade-thinking.md)
+- [macOS 下使用 TinyASR 与 Python ctypes 实现中文会议录音离线转写](local-models/tinyasr-zh-runtime.md)
+- [使用 Open Code Review v1.15.2 对 Git 变更执行提交前 AI 代码评审](coding-tools/open-code-review-max-retries.md)
+- [从零搭建 Horizon v2.0.0 本地中文 AI 技术日报与验收调优教程](automation-platforms/horizon-profile-routing.md)
+- [LangChain 工单多轮对话 Token 用量对账与单文件 JSONL 审计](developer-integration/langchain-message-usage.md)
+- [自部署 vLLM 压测流式服务：确定并发上限与 TTFT P99 门槛](local-models/vllm-ttft-percentiles.md)
 
 ## 2026 年 12 月专题教程
 

@@ -1,5 +1,5 @@
 site_name: NexoToken AI API 中转与工具配置教程
-site_description: 217 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
+site_description: 204 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
 site_author: NexoToken
 site_url: https://docs.nexotoken.net/
 repo_name: 18534516725/llm-api-setup-guides
@@ -108,7 +108,6 @@ nav:
       - AI API 预算估算: basics/api-budget-estimation.md
       - API Key 泄露处置: basics/api-key-leak-response.md
       - SSE 流式响应排查: basics/sse-streaming-debug.md
-      - "Claude API 返回 HTTP 200 后仍报错，怎样判断流式响应是否完整？": basics/claude-api-error-stage.md
       - Tool Calling 兼容性: basics/tool-calling-compatibility.md
       - API 上线前健康检查: basics/api-health-check.md
       - Embedding 与 Rerank API: basics/embeddings-rerank-api.md
@@ -118,7 +117,6 @@ nav:
       - 工具兼容性总表: basics/compatibility-matrix.md
       - 兼容 API 上线验收: basics/compatible-api-evaluation.md
       - Token 与 Agent 成本: basics/token-context-agent-cost.md
-      - "缓存命中率从 90% 提到 95%，Agent 成本能减半吗？": basics/cache-hit-task-cost.md
       - 流式、工具与长上下文测试: basics/streaming-tools-context-testing.md
       - MCP 入门与安全配置: basics/mcp-basics-security.md
       - MCP 2026-07-28 新规范: basics/mcp-2026-07-28.md
@@ -133,7 +131,6 @@ nav:
   - AI 编程工具:
       - "Codex AGENTS.md 加载路径验证": coding-tools/codex-project-instructions.md
       - "Codex exec 非交互输出与 CI 结果验收：如何把终端输出变成可检查的工件": coding-tools/codex-noninteractive.md
-      - "Codex CLI 0.180.0：TUI 实时追踪长时间运行的 MCP 工具调用": coding-tools/codex-mcp-task-progress.md
       - "git worktree list --porcelain 状态识别指南": coding-tools/codex-worktrees.md
       - "Codex config.toml 中 model_provider 与 model_providers 键名必须一致": coding-tools/codex-provider-selection.md
       - "Claude Code 项目 CLAUDE.md 与 .claude/rules/ 路径核查": coding-tools/claude-code-memory-files.md
@@ -149,12 +146,10 @@ nav:
       - Repomix 代码上下文: coding-tools/repomix.md
       - Context7 版本文档: coding-tools/context7.md
       - Claude Code: coding-tools/claude-code.md
-      - "Open Code Review 的 max_retries 设为 1，为什么一次评审能发出四次请求？": coding-tools/open-code-review-max-retries.md
+      - "使用 Open Code Review v1.15.2 对 Git 变更执行提交前 AI 代码评审": coding-tools/open-code-review-max-retries.md
       - Claude Code 权限与工具: coding-tools/claude-code-permissions.md
       - Claude Code 进阶: coding-tools/claude-code-advanced.md
       - Codex CLI: coding-tools/codex-cli.md
-      - "Codex 长对话压缩时报 404，怎样区分路径错误和历史项缺失？": coding-tools/codex-compaction-404.md
-      - "Codex CLI 的 --effort 怎么用？分别检查 exec 和 review": coding-tools/codex-cli-effort.md
       - Codex reasoning effort: coding-tools/codex-reasoning-effort.md
       - Windows 配置 Codex CLI: coding-tools/codex-windows-setup.md
       - Qwen Code: coding-tools/qwen-code.md
@@ -188,7 +183,7 @@ nav:
       - "Ollama 结构化输出提取发票字段：空值与空串的处理办法": local-models/ollama-json-schema.md
       - "LM Studio 启用认证后 401 的手工定位思路": local-models/lm-studio-auth.md
       - "vLLM 前缀缓存适用的对话任务场景分析": local-models/vllm-prefix-cache.md
-      - "vLLM 首字延迟怎么查？复算 TTFT 的 P99，避免混用秒和毫秒": local-models/vllm-ttft-percentiles.md
+      - "自部署 vLLM 压测流式服务：确定并发上限与 TTFT P99 门槛": local-models/vllm-ttft-percentiles.md
       - "vLLM 结构化输出：choice 枚举约束与 JSON 校验的边界": local-models/vllm-structured-output.md
       - "ollama-离线视觉能力手动检查指南": local-models/ollama-vision-input.md
       - "Apple Silicon 用 MLX LM 启动本地推理服务并验证接口": local-models/mlx-lm-local.md
@@ -196,14 +191,9 @@ nav:
       - LM Studio: local-models/lm-studio.md
       - llama.cpp / llama-server: local-models/llama-cpp-server.md
       - LocalAI: local-models/localai.md
-      - "MAGI-2 模型下载完整了吗？用索引检查 41 个权重分片": local-models/magi2-shard-index.md
-      - "TinyASR 中文语音包下载后校验失败？先分清运行包和训练权重": local-models/tinyasr-zh-runtime.md
+      - "macOS 下使用 TinyASR 与 Python ctypes 实现中文会议录音离线转写": local-models/tinyasr-zh-runtime.md
       - vLLM: local-models/vllm.md
-      - "Dory2.0 从四轮改成一轮，为什么要一起检查 draft_loops？": local-models/dory2-loop-draft.md
-      - "GLM-5.4 转换后只剩一个 EOS ID？用 Python 核对三处停止标记": local-models/glm54-eos-token-audit.md
-      - "NVIDIA Nemotron Labs Cascade 3 30B A3B 关闭思考仍出现 think 标签：只核验模板末尾": local-models/nemotron-cascade-thinking.md
       - SGLang: local-models/sglang.md
-      - "Hy4.1-flash 的 no_think 没生效？检查参数层级和工具重试分支": local-models/hy41-flash-no-think.md
       - Xinference: local-models/xinference.md
   - 聊天客户端:
       - Cherry Studio: chat-clients/cherry-studio.md
@@ -244,7 +234,7 @@ nav:
       - Vercel AI SDK 自定义 Base URL: developer-integration/vercel-ai-sdk-base-url.md
       - OpenAI Agents SDK: developer-integration/openai-agents-sdk.md
       - LangChain: developer-integration/langchain.md
-      - "LangChain 消息还原后 usage_metadata 变成 None？对照 1.9.7 和 1.9.8": developer-integration/langchain-message-usage.md
+      - "LangChain 工单多轮对话 Token 用量对账与单文件 JSONL 审计": developer-integration/langchain-message-usage.md
       - LlamaIndex: developer-integration/llamaindex.md
       - Vercel AI SDK: developer-integration/vercel-ai-sdk.md
       - Spring AI: developer-integration/spring-ai.md
@@ -283,12 +273,9 @@ nav:
       - RAGFlow: self-hosted/ragflow.md
       - MaxKB: self-hosted/maxkb.md
       - OpenClaw: self-hosted/openclaw.md
-      - "OpenClaw 缓存写入量一样，为什么费用估算会差一倍？": self-hosted/openclaw-cache-write-ttl.md
       - AstrBot: self-hosted/astrbot.md
       - LangBot: self-hosted/langbot.md
       - LiteLLM Proxy: self-hosted/litellm-proxy.md
-      - "LiteLLM 流式工具名只剩后半截？按两层 index 还原调用": self-hosted/litellm-stream-tool-name.md
-      - "LiteLLM /v1/responses 多步函数工具 Invalid signature in thinking block（v1.115.1 含修复）": self-hosted/litellm-responses-thinking.md
   - 文档解析:
       - "如何手工检查 MinerU 长表格跨页漏行": document-processing/mineru-table-audit.md
       - "MinerU 扫描版 PDF 的 OCR 质量人工复核指南": document-processing/mineru-ocr-quality.md
@@ -307,7 +294,7 @@ nav:
       - 采集与浏览器工具选型: data-collection/crawler-comparison.md
   - 自动化平台:
       - n8n: automation-platforms/n8n.md
-      - "Horizon 2.0 的 RSS 分错栏目，怎样设置 profile 和回退顺序？": automation-platforms/horizon-profile-routing.md
+      - "从零搭建 Horizon v2.0.0 本地中文 AI 技术日报与验收调优教程": automation-platforms/horizon-profile-routing.md
       - Flowise: automation-platforms/flowise.md
       - Langflow: automation-platforms/langflow.md
   - 效率工具:

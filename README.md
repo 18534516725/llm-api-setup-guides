@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=LLM%20API%20Setup%20Guides&fontSize=48&fontColor=fff&animation=fadeIn&fontAlignY=32&desc=%E4%B8%80%E6%8A%8A%20Key%EF%BC%8C%E7%8E%A9%E8%BD%AC%E6%89%80%E6%9C%89%20AI%20%E5%B7%A5%E5%85%B7&descSize=18&descAlignY=55" alt="LLM API Setup Guides" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=760&lines=217+%E7%AF%87%E4%B8%AD%E6%96%87+AI+%E5%B7%A5%E5%85%B7%E4%BF%9D%E5%A7%86%E7%BA%A7%E6%8E%A5%E5%85%A5%E6%95%99%E7%A8%8B;%E5%AE%A2%E6%88%B7%E7%AB%AF+%2F+%E7%BC%96%E7%A8%8B%E4%BB%A3%E7%90%86+%2F+%E6%9C%AC%E5%9C%B0%E6%A8%A1%E5%9E%8B+%2F+RAG;%E6%8C%81%E7%BB%AD%E6%A0%B8%E5%AF%B9%E5%AE%98%E6%96%B9%E6%96%87%E6%A1%A3%EF%BC%8C%E6%AC%A2%E8%BF%8E+Star+⭐" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=760&lines=204+%E7%AF%87%E4%B8%AD%E6%96%87+AI+%E5%B7%A5%E5%85%B7%E4%BF%9D%E5%A7%86%E7%BA%A7%E6%8E%A5%E5%85%A5%E6%95%99%E7%A8%8B;%E5%AE%A2%E6%88%B7%E7%AB%AF+%2F+%E7%BC%96%E7%A8%8B%E4%BB%A3%E7%90%86+%2F+%E6%9C%AC%E5%9C%B0%E6%A8%A1%E5%9E%8B+%2F+RAG;%E6%8C%81%E7%BB%AD%E6%A0%B8%E5%AF%B9%E5%AE%98%E6%96%B9%E6%96%87%E6%A1%A3%EF%BC%8C%E6%AC%A2%E8%BF%8E+Star+⭐" alt="Typing SVG" />
 
 <br/>
 
@@ -121,43 +121,15 @@
 
 ## 📖 教程目录
 
-> 当前共 **217 篇中文文档，覆盖 112 款工具、协议、平台与开发框架**。不知道选哪个？先打开支持站内搜索的 **[在线中文文档站](https://docs.nexotoken.net/)**，或查看 **[GitHub 教程总目录](./guides/教程总目录.md)** 和 **[兼容性总表](./guides/basics/compatibility-matrix.md)**。
+> 当前共 **204 篇中文文档，覆盖 112 款工具、协议、平台与开发框架**。不知道选哪个？先打开支持站内搜索的 **[在线中文文档站](https://docs.nexotoken.net/)**，或查看 **[GitHub 教程总目录](./guides/教程总目录.md)** 和 **[兼容性总表](./guides/basics/compatibility-matrix.md)**。
 
-### 2026 年 12 月 30 日更新
+### 2026 年 12 月 31 日更新
 
-- [LiteLLM 流式工具名只剩后半截？按两层 index 还原调用](./guides/self-hosted/litellm-stream-tool-name.md)
-- [MAGI-2 模型下载完整了吗？用索引检查 41 个权重分片](./guides/local-models/magi2-shard-index.md)
-- [OpenClaw 缓存写入量一样，为什么费用估算会差一倍？](./guides/self-hosted/openclaw-cache-write-ttl.md)
-
-### 2026 年 12 月 29 日更新
-
-- [LangChain 消息还原后 usage_metadata 变成 None？对照 1.9.7 和 1.9.8](./guides/developer-integration/langchain-message-usage.md)
-- [Dory2.0 从四轮改成一轮，为什么要一起检查 draft_loops？](./guides/local-models/dory2-loop-draft.md)
-- [Codex 长对话压缩时报 404，怎样区分路径错误和历史项缺失？](./guides/coding-tools/codex-compaction-404.md)
-
-### 2026 年 12 月 28 日更新
-
-- [TinyASR 中文语音包下载后校验失败？先分清运行包和训练权重](./guides/local-models/tinyasr-zh-runtime.md)
-- [Codex CLI 的 --effort 怎么用？分别检查 exec 和 review](./guides/coding-tools/codex-cli-effort.md)
-- [缓存命中率从 90% 提到 95%，Agent 成本能减半吗？](./guides/basics/cache-hit-task-cost.md)
-
-### 2026 年 12 月 27 日更新
-
-- [Horizon 2.0 的 RSS 分错栏目，怎样设置 profile 和回退顺序？](./guides/automation-platforms/horizon-profile-routing.md)
-- [Hy4.1-flash 的 no_think 没生效？检查参数层级和工具重试分支](./guides/local-models/hy41-flash-no-think.md)
-- [vLLM 首字延迟怎么查？复算 TTFT 的 P99，避免混用秒和毫秒](./guides/local-models/vllm-ttft-percentiles.md)
-
-### 2026 年 12 月 26 日更新
-
-- [Open Code Review 的 max_retries 设为 1，为什么一次评审能发出四次请求？](./guides/coding-tools/open-code-review-max-retries.md)
-- [GLM-5.4 转换后只剩一个 EOS ID？用 Python 核对三处停止标记](./guides/local-models/glm54-eos-token-audit.md)
-- [Claude API 返回 HTTP 200 后仍报错，怎样判断流式响应是否完整？](./guides/basics/claude-api-error-stage.md)
-
-### 2026 年 12 月 25 日更新
-
-- [Codex CLI 0.180.0：TUI 实时追踪长时间运行的 MCP 工具调用](./guides/coding-tools/codex-mcp-task-progress.md)
-- [LiteLLM /v1/responses 多步函数工具 Invalid signature in thinking block（v1.115.1 含修复）](./guides/self-hosted/litellm-responses-thinking.md)
-- [NVIDIA Nemotron Labs Cascade 3 30B A3B 关闭思考仍出现 think 标签：只核验模板末尾](./guides/local-models/nemotron-cascade-thinking.md)
+- [macOS 下使用 TinyASR 与 Python ctypes 实现中文会议录音离线转写](./guides/local-models/tinyasr-zh-runtime.md)
+- [使用 Open Code Review v1.15.2 对 Git 变更执行提交前 AI 代码评审](./guides/coding-tools/open-code-review-max-retries.md)
+- [从零搭建 Horizon v2.0.0 本地中文 AI 技术日报与验收调优教程](./guides/automation-platforms/horizon-profile-routing.md)
+- [LangChain 工单多轮对话 Token 用量对账与单文件 JSONL 审计](./guides/developer-integration/langchain-message-usage.md)
+- [自部署 vLLM 压测流式服务：确定并发上限与 TTFT P99 门槛](./guides/local-models/vllm-ttft-percentiles.md)
 
 ### 2026 年 12 月专题教程
 
