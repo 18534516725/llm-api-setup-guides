@@ -1,5 +1,5 @@
 site_name: NexoToken AI API 中转与工具配置教程
-site_description: 204 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
+site_description: 207 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
 site_author: NexoToken
 site_url: https://docs.nexotoken.net/
 repo_name: 18534516725/llm-api-setup-guides
@@ -149,6 +149,8 @@ nav:
       - "使用 Open Code Review v1.15.2 对 Git 变更执行提交前 AI 代码评审": coding-tools/open-code-review-max-retries.md
       - Claude Code 权限与工具: coding-tools/claude-code-permissions.md
       - Claude Code 进阶: coding-tools/claude-code-advanced.md
+      - "用 UI UX Pro Max 固化 API 用量仪表盘设计规范与 CSS 交付": coding-tools/ui-ux-pro-max-dashboard.md
+      - "用 Codex 与 Render Anything 在本机制作产品更新短视频": coding-tools/raea-product-video.md
       - Codex CLI: coding-tools/codex-cli.md
       - Codex reasoning effort: coding-tools/codex-reasoning-effort.md
       - Windows 配置 Codex CLI: coding-tools/codex-windows-setup.md
@@ -282,6 +284,7 @@ nav:
       - "PDF 章节标题核验：同名小节定位与排查指南": document-processing/pdf-heading-order.md
       - "MarkItDown 批量转换前检测同名输出文件覆盖": document-processing/markitdown-batch.md
       - "GitHub 中文开发手册：Docling 与 MinerU 解析结果对知识库检索影响的手动检查指南": document-processing/pdf-rag-eval.md
+      - "MinerU 4.5.8 批量把 Word 接口变更记录整理为可追溯 Markdown": document-processing/mineru-docx-batch.md
       - MinerU 4 PDF 与 OCR: document-processing/mineru.md
       - Docling 结构化解析: document-processing/docling.md
       - MarkItDown 格式转换: document-processing/markitdown.md

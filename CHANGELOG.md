@@ -2,6 +2,14 @@
 
 本项目使用日期记录文档批次。产品界面和 API 能力变化很快，具体教程中的“最后核验”日期比本页更重要。
 
+## 2027-01-01
+
+新增 3 篇教程，现有 207 篇中文分类文档。可跟随示例生成用量卡、核验 Word 批次和渲染产品短片。
+
+- [用 UI UX Pro Max 固化 API 用量仪表盘设计规范与 CSS 交付](./guides/coding-tools/ui-ux-pro-max-dashboard.md)
+- [MinerU 4.5.8 批量把 Word 接口变更记录整理为可追溯 Markdown](./guides/document-processing/mineru-docx-batch.md)
+- [用 Codex 与 Render Anything 在本机制作产品更新短视频](./guides/coding-tools/raea-product-video.md)
+
 ## 2026-12-31
 
 复核 12 月 25 日至 30 日的 18 篇教程，撤下 13 篇，原址重写以下 5 篇。现有 204 篇中文分类文档。下方六天的批次标题保留为历史记录。

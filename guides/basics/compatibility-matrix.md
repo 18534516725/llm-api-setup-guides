@@ -1,6 +1,6 @@
 # 主流 AI 工具自定义 API 兼容性总表
 
-> 目录更新：2026-12-31 · 覆盖 112 款工具、协议、平台与开发框架（含 1 项停运历史资料）
+> 目录更新：2027-01-01 · 覆盖 114 款工具、协议、平台与开发框架（含 1 项停运历史资料）
 
 > [!NOTE]
 > 本文适用于任何符合对应协议的 API。还没有测试 Key 时，可查看 [教程配套 API](https://www.nexotoken.net/?ref=github)。
@@ -10,6 +10,14 @@
 这张表回答三个问题：**该选哪个工具、它需要什么协议、接入后哪些能力还要单独验证。**“支持自定义 API”只代表存在配置入口，不代表聊天、图片、工具调用、知识库和 Agent 全部兼容。
 
 ## 1. 一眼选工具
+
+### 2027 年 1 月 1 日更新
+
+| 工作流 | 本机产物 | 接入与验收 |
+|---|---|---|
+| [用 UI UX Pro Max 固化 API 用量仪表盘设计规范与 CSS 交付](../coding-tools/ui-ux-pro-max-dashboard.md) | 主规范、页面覆盖和 CSS 变量 | 本地搜索不需要密钥，交给编程助手前先验证文本对比度 |
+| [MinerU 4.5.8 批量把 Word 接口变更记录整理为可追溯 Markdown](../document-processing/mineru-docx-batch.md) | Markdown 与版本索引 | 原生 DOCX 采用本地 flash，验收标题、标记和表格后再入库 |
+| [用 Codex 与 Render Anything 在本机制作产品更新短视频](../coding-tools/raea-product-video.md) | 产品短片与静帧 | 本地渲染无需模型，另用 ffprobe 核对时长、帧率和音轨 |
 
 ### 2026 年 12 月 31 日更新
 
