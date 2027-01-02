@@ -121,7 +121,13 @@
 
 ## 📖 教程目录
 
-> 当前共 **207 篇中文文档，覆盖 114 款工具、协议、平台与开发框架**。不知道选哪个？先打开支持站内搜索的 **[在线中文文档站](https://docs.nexotoken.net/)**，或查看 **[GitHub 教程总目录](./guides/教程总目录.md)** 和 **[兼容性总表](./guides/basics/compatibility-matrix.md)**。
+> 当前共 **210 篇中文文档，覆盖 117 款工具、协议、平台与开发框架**。不知道选哪个？先打开支持站内搜索的 **[在线中文文档站](https://docs.nexotoken.net/)**，或查看 **[GitHub 教程总目录](./guides/教程总目录.md)** 和 **[兼容性总表](./guides/basics/compatibility-matrix.md)**。
+
+### 2027 年 1 月 2 日更新
+
+- [用 llmfit 在下载前做 Qwen4-35B-A3B 与 Qwen3-8B 容量选型并生成 2x2 CSV 表](./guides/local-models/llmfit-qwen-capacity.md)
+- [用 NVIDIA SkillEvaluator 1.5.0 建立 Codex CLI 与 Claude Code 技能提交前两道静态检查](./guides/developer-integration/skillevaluator-preflight.md)
+- [用 Firecrawl Local 0.1.1 构建可校验的 RAG 文档采集包与差异比对](./guides/data-collection/firecrawl-local-rag.md)
 
 ### 2027 年 1 月 1 日更新
 

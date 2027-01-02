@@ -1,5 +1,5 @@
 site_name: NexoToken AI API 中转与工具配置教程
-site_description: 207 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
+site_description: 210 篇中文 AI API、Agent 协议、Codex、Claude Code、MCP、Base URL、客户端配置与错误排查教程。
 site_author: NexoToken
 site_url: https://docs.nexotoken.net/
 repo_name: 18534516725/llm-api-setup-guides
@@ -192,6 +192,7 @@ nav:
       - Ollama: local-models/ollama.md
       - LM Studio: local-models/lm-studio.md
       - llama.cpp / llama-server: local-models/llama-cpp-server.md
+      - "用 llmfit 在下载前做 Qwen4-35B-A3B 与 Qwen3-8B 容量选型并生成 2x2 CSV 表": local-models/llmfit-qwen-capacity.md
       - LocalAI: local-models/localai.md
       - "macOS 下使用 TinyASR 与 Python ctypes 实现中文会议录音离线转写": local-models/tinyasr-zh-runtime.md
       - vLLM: local-models/vllm.md
@@ -210,6 +211,7 @@ nav:
       - SillyTavern: chat-clients/sillytavern.md
   - 开发集成:
       - "Agent Skills SKILL.md 手动检查指南": developer-integration/skills-trigger-eval.md
+      - "用 NVIDIA SkillEvaluator 1.5.0 建立 Codex CLI 与 Claude Code 技能提交前两道静态检查": developer-integration/skillevaluator-preflight.md
       - "Agent Skills 渐进加载排查：SKILL.md 拆分与本地校验": developer-integration/skills-context-budget.md
       - "MCP stdio 服务器把日志写进 stdout 导致客户端解析失败：复现与分流做法": developer-integration/mcp-stdio-debug.md
       - "MCP Streamable HTTP 会话丢失与重连状态迁移": developer-integration/mcp-streamable-http.md
@@ -293,6 +295,7 @@ nav:
       - "Crawl4AI raw_markdown 与 fit_markdown 离线对比：保留正文、筛掉噪声": data-collection/crawl4ai-pruning.md
       - "相对链接修复：用 urljoin 处理 Markdown 文档中的路径跳转": data-collection/markdown-link-resolution.md
       - Firecrawl API: data-collection/firecrawl.md
+      - "用 Firecrawl Local 0.1.1 构建可校验的 RAG 文档采集包与差异比对": data-collection/firecrawl-local-rag.md
       - Crawl4AI 本地采集: data-collection/crawl4ai.md
       - 采集与浏览器工具选型: data-collection/crawler-comparison.md
   - 自动化平台:

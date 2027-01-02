@@ -1,6 +1,6 @@
 # 主流 AI 工具自定义 API 兼容性总表
 
-> 目录更新：2027-01-01 · 覆盖 114 款工具、协议、平台与开发框架（含 1 项停运历史资料）
+> 目录更新：2027-01-02 · 覆盖 117 款工具、协议、平台与开发框架（含 1 项停运历史资料）
 
 > [!NOTE]
 > 本文适用于任何符合对应协议的 API。还没有测试 Key 时，可查看 [教程配套 API](https://www.nexotoken.net/?ref=github)。
@@ -10,6 +10,14 @@
 这张表回答三个问题：**该选哪个工具、它需要什么协议、接入后哪些能力还要单独验证。**“支持自定义 API”只代表存在配置入口，不代表聊天、图片、工具调用、知识库和 Agent 全部兼容。
 
 ## 1. 一眼选工具
+
+### 2027 年 1 月 2 日更新
+
+| 工作流 | 本机产物 | 接入与验收 |
+|---|---|---|
+| [用 llmfit 在下载前做 Qwen4-35B-A3B 与 Qwen3-8B 容量选型并生成 2x2 CSV 表](../local-models/llmfit-qwen-capacity.md) | 四组容量估算、CSV 和 JSON | 对照两种上下文的 KV 估算、显存规划值和卸载模式，无需下载权重 |
+| [用 NVIDIA SkillEvaluator 1.5.0 建立 Codex CLI 与 Claude Code 技能提交前两道静态检查](../developer-integration/skillevaluator-preflight.md) | 技能检查脚本和静态报告 | 核对两端加载规则与模板引用。未启动客户端或调用模型 |
+| [用 Firecrawl Local 0.1.1 构建可校验的 RAG 文档采集包与差异比对](../data-collection/firecrawl-local-rag.md) | Markdown 资料包与变更清单 | 禁用浏览器与云回退，验证正文、来源及哈希后再入库 |
 
 ### 2027 年 1 月 1 日更新
 

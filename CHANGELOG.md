@@ -2,6 +2,14 @@
 
 本项目使用日期记录文档批次。产品界面和 API 能力变化很快，具体教程中的“最后核验”日期比本页更重要。
 
+## 2027-01-02
+
+新增 3 篇教程，现有 210 篇中文分类文档。本批覆盖模型下载前的容量决策、技能提交前检查和知识库资料更新。
+
+- [用 llmfit 在下载前做 Qwen4-35B-A3B 与 Qwen3-8B 容量选型并生成 2x2 CSV 表](./guides/local-models/llmfit-qwen-capacity.md)
+- [用 NVIDIA SkillEvaluator 1.5.0 建立 Codex CLI 与 Claude Code 技能提交前两道静态检查](./guides/developer-integration/skillevaluator-preflight.md)
+- [用 Firecrawl Local 0.1.1 构建可校验的 RAG 文档采集包与差异比对](./guides/data-collection/firecrawl-local-rag.md)
+
 ## 2027-01-01
 
 新增 3 篇教程，现有 207 篇中文分类文档。可跟随示例生成用量卡、核验 Word 批次和渲染产品短片。

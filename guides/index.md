@@ -1,6 +1,6 @@
 ---
 title: AI API 接入与选型教程｜Codex、Claude Code 和 OpenClaw
-description: 用 207 篇中文教程核对 API 价格、缓存账单与流式稳定性。按工具查找 Codex 的 Base URL、Claude Code 认证和 OpenClaw 配置，排查 401、404 与 429。
+description: 用 210 篇中文教程核对 API 价格、缓存账单与流式稳定性。按工具查找 Codex 的 Base URL、Claude Code 认证和 OpenClaw 配置，排查 401、404 与 429。
 ---
 
 # 中文 AI API 接入教程
@@ -11,7 +11,7 @@ description: 用 207 篇中文教程核对 API 价格、缓存账单与流式稳
 
 ## 一把 Key，接入你真正使用的 AI 工具
 
-这里整理了 **207 篇中文实操文档**，覆盖 AI 编程工具、Agent 协议、本地模型、聊天客户端、开发框架、知识库、自动化平台、可观测性与自动化评测。每篇教程都从安装讲到首次请求，并把密钥安全、MCP 权限、401、404、429、协议不匹配和流式输出等高频问题讲清楚。
+这里整理了 **210 篇中文实操文档**，覆盖 AI 编程工具、Agent 协议、本地模型、聊天客户端、开发框架、知识库、自动化平台、可观测性与自动化评测。每篇教程都从安装讲到首次请求，并把密钥安全、MCP 权限、401、404、429、协议不匹配和流式输出等高频问题讲清楚。
 
 <div class="hero__actions">
   <a class="md-button md-button--primary" href="教程总目录/">浏览全部教程</a>
@@ -22,7 +22,7 @@ description: 用 207 篇中文教程核对 API 价格、缓存账单与流式稳
 
 <div class="trust-row" markdown>
 
-**207 篇中文文档** · **114 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
+**210 篇中文文档** · **117 款工具、协议与框架** · **选择、配置、安全、验证、成本、排错一页讲完**
 
 </div>
 
@@ -50,6 +50,12 @@ description: 用 207 篇中文教程核对 API 价格、缓存账单与流式稳
 | [OpenClaw 一次任务调用几次模型？](self-hosted/openclaw.md) | 按任务归集工具循环和重试，和 [Agent 成本拆解](basics/token-context-agent-cost.md) 对照。 |
 
 第一次接触中转服务，可以从 [API 中转站选型与验证](basics/api-relay-guide.md) 开始。
+
+## 2027 年 1 月 2 日更新
+
+- [用 llmfit 在下载前做 Qwen4-35B-A3B 与 Qwen3-8B 容量选型并生成 2x2 CSV 表](local-models/llmfit-qwen-capacity.md)
+- [用 NVIDIA SkillEvaluator 1.5.0 建立 Codex CLI 与 Claude Code 技能提交前两道静态检查](developer-integration/skillevaluator-preflight.md)
+- [用 Firecrawl Local 0.1.1 构建可校验的 RAG 文档采集包与差异比对](data-collection/firecrawl-local-rag.md)
 
 ## 2027 年 1 月 1 日更新
 
